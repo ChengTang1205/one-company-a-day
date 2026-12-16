@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每天一家公司 · One Company a Day</title>
+<meta name="description" content="用一份公开财报，拆解一门生意。读懂收入和利润，再亲手调整参数，做一次经营决策。">
+<meta property="og:title" content="每天一家公司 · One Company a Day">
+<meta property="og:description" content="用一份公开财报，拆解一门生意。读懂收入和利润，再亲手调整参数，做一次经营决策。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://chengtang1205.github.io/one-company-a-day/">
+<meta property="og:url" content="https://chengtang1205.github.io/one-company-a-day/">
+<meta property="og:image" content="https://chengtang1205.github.io/one-company-a-day/assets/share.png">
+<meta property="og:image:alt" content="每天一家公司 · 互动商业案例">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20width%3D%2244%22%20height%3D%2244%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%0A%20%20%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2211%22%20fill%3D%22%23192e32%22%2F%3E%0A%20%20%3Cpath%20fill%3D%22%23f5f1dd%22%20d%3D%22M7%2013%2020.7%2017V35L7%2030.8zM37%2013%2023.3%2017V35L37%2030.8z%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M22%2014%2011%2010.7%2022%207l11%203.7z%22%20fill%3D%22%23ff7b46%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M11%2026v-6m3%207V19m3%209v-5%22%20stroke%3D%22%23192e32%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m26.5%2022%207-2m-7%206%207-2%22%20stroke%3D%22%23192e32%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f32;--dim:#546661;--line:#d7ddd5;--paper:#fbfaf4;--orange:#e95126;--cream:#fffef9;--green:#096757;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body,h1,h2,h3,p,figure{margin:0}a{color:inherit;text-decoration:none}input,button{color:inherit;font:inherit}button{cursor:pointer}button,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #2574af;outline-offset:4px}svg{display:block}
+.wrap{max-width:1180px;width:calc(100% - 112px);margin:0 auto}
+.top{border-bottom:1px solid var(--line)}.barrow,.brand,.links,.actions,.pill,.foot,.line,.mini,.kicker,.tools{display:flex;align-items:center}
+.barrow,.foot,.line{justify-content:space-between}.barrow{height:84px}.brand{gap:11px;line-height:1.18;flex-shrink:0}
+.brand b{font-size:20px;letter-spacing:.025em;display:block;font-weight:750}.brand small{font:650 10px/1.25 var(--mono);letter-spacing:.155em;display:block;margin-top:4px}
+.links{gap:32px;font-weight:550;font-size:14px}.links a:hover,.foot a:hover,.mini:hover{color:#ae391d}
+.pill,.mini{gap:8px;white-space:nowrap;justify-content:center}.pill{padding:11px 21px;border:1.5px solid var(--ink);border-radius:9px;background:var(--ink);color:white;font-size:15px;font-weight:580}
+.pill:hover{background:#28504d}.pill.quiet{background:transparent;color:var(--ink);border-color:#a8b4ab}.pill.quiet:hover,.pill.quiet[aria-pressed=true]{background:#efece1}
+.links .pill{padding:6px 13px;font-size:14px}
+.icon{width:18px;height:18px;flex:none}
+.kicker{font:600 12px/1.4 var(--mono);letter-spacing:.1em;gap:9px;color:#9b381b}.kicker:before{content:'';display:block;height:2px;width:24px;background:var(--orange)}
+.melon{--surface:#ffe1c6;--tone:#b63d18}.mint{--surface:#cfeadb;--tone:#146454}.blue{--surface:#d1e3f9;--tone:#244f8e}
+.foot{gap:20px;border-top:1px solid var(--line);padding:26px 0 34px;margin-top:56px;font-size:13px;line-height:1.75;color:var(--dim)}
+.foot strong{color:var(--ink)}.foot .mini{font-weight:600}.foot a{text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+.sharebox{overflow-wrap:anywhere}
+@media(max-width:960px){.wrap{width:calc(100% - 64px)}}
+@media(max-width:680px){.wrap{width:calc(100% - 36px)}.barrow{height:68px}.brand{gap:7px}.brand svg{width:34px;height:34px}.brand b{font-size:16px}.brand small{font-size:8px}.links{gap:15px;font-size:13px}.links .pill{font-size:13px;padding:6px 9px}.links .pill svg,.links .wide{display:none}.foot{align-items:flex-start;flex-wrap:wrap;margin-top:34px}.pill{padding:10px 16px;font-size:14px}.kicker{font-size:11px}}
+@media(max-width:370px){.links{gap:10px}.links .pill{font-size:12px;padding:6px}.brand small{letter-spacing:.08em}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a,button,.tile{transition:background .16s,color .16s,box-shadow .16s,transform .16s}}
+.hero{display:grid;grid-template-columns:1.06fr 1fr;gap:3%;align-items:center;padding:50px 0 44px}
+.hero h1{font-size:clamp(43px,4.45vw,66px);letter-spacing:-.04em;line-height:1.22;font-weight:780;margin:16px 0}
+.hero h1 em{font-style:normal;position:relative;white-space:nowrap}.hero h1 em svg{position:absolute;width:100%;height:.21em;left:0;bottom:-.09em;z-index:-1}
+.hero p{color:var(--dim);font-size:17px;line-height:1.85;margin:21px 0 24px;max-width:30em}
+.hero .art{background-image:radial-gradient(#c4cfc4 .8px, transparent .9px);background-size:16px 16px;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 87%,transparent)}
+.art svg{width:100%;margin:auto;height:auto;max-height:365px}.actions{gap:14px;flex-wrap:wrap}.actions .icon{width:20px}
+#library{scroll-margin:20px;border-top:1px solid #9ea99f;padding-top:26px}.line{gap:14px;flex-wrap:wrap}.line h2{font-size:25px;letter-spacing:-.025em}
+.line h2 span{font:500 13px var(--mono);color:#50665d;margin-left:12px;letter-spacing:.02em}
+.tools{gap:10px;flex-wrap:wrap}.finder{display:flex;align-items:center;gap:9px;padding:0 12px;border:1px solid #bdc7bf;border-radius:8px;background:#fffefa;font-size:14px;min-height:42px;flex:1}
+.finder input{background:transparent;border:0;padding:7px 0;width:175px;outline:0;min-width:0}.finder:focus-within{outline:2px solid var(--green);outline-offset:2px}.finder input::placeholder{color:#6e7b77}
+.tools .pill{padding:8px 13px;font-size:14px;min-height:42px;border-width:1px}.tools [aria-pressed=true] svg{fill:#f8c758}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:21px}.tile{border-radius:16px;overflow:hidden;border:1px solid #cbd3cb;background:var(--cream);position:relative;display:flex;flex-direction:column}
+.tile:hover{transform:translateY(-3px);box-shadow:0 9px 24px #112e2e10;border-color:#889e90}
+.cover{background:var(--surface);position:relative;height:165px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #213f3620}
+.cover>svg{width:65%;height:94%}.serial{font:600 12px/1.3 var(--mono);position:absolute;top:17px;left:17px;letter-spacing:.06em}
+.save{background:none;border:0;width:44px;height:44px;position:absolute;top:4px;right:5px;display:grid;place-items:center;border-radius:50%;z-index:2}
+.save:hover{background:#ffffff85}.save[aria-pressed=true] svg{fill:currentColor}
+.tilemain{padding:18px 21px 22px;flex:auto;display:flex;flex-direction:column}
+.by{display:flex;justify-content:space-between;align-items:center;color:var(--dim);font-size:13px}.by b{color:var(--tone);font:700 16px/1.3 var(--mono);letter-spacing:-.03em}
+.by .seen{font-size:12px;color:var(--green);margin-left:6px}
+.tile h3{font-weight:680;line-height:1.5;font-size:clamp(18px,1.58vw,23px);min-height:3em;margin:10px 0 13px;text-wrap:balance;letter-spacing:-.014em}
+.tile h3 a:after{content:"";position:absolute;inset:0;z-index:1}.tile h3 a:focus-visible:after{outline:3px solid var(--green);outline-offset:-4px;border-radius:14px}
+.tags{display:flex;flex-wrap:wrap;gap:5px 12px;font-size:13px;color:var(--dim);margin-top:auto}
+.try{padding-top:14px;border-top:1px dashed #ccd6cd;margin-top:16px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:7px;align-self:stretch;z-index:2;position:relative}
+.try svg:last-child{margin-left:auto}.try:hover{color:#ae391d}
+#empty{text-align:center;padding:38px 10px}#empty button{margin:14px auto}
+.guide{margin-top:56px;padding:26px 32px 30px;border:1px solid #d4d9c9;border-radius:15px;background:#f1f2e8;scroll-margin-top:20px}
+.guide h2{font-size:22px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:18px}.steps b{display:block;font-size:16px}.steps p{margin-top:5px;color:var(--dim);font-size:14px}.steps span{margin-right:10px;font:600 14px var(--mono);color:#a13619}
+@media(min-width:961px) and (max-height:840px){.hero{padding:32px 0}.art svg{max-height:310px}.hero h1{font-size:52px}.cover{height:140px}.barrow{height:74px}}
+@media(max-width:960px){.hero{grid-template-columns:1.1fr 1fr;gap:0;padding:40px 0}.hero p{font-size:15px}.cards{gap:13px}.cover{height:135px}.tilemain{padding:14px}.serial{left:10px;top:13px;font-size:10px}.by b{font-size:14px}.by{font-size:12px}.tags{font-size:12px}.tile h3{font-size:17px}.cover>svg{align-self:flex-end;margin-bottom:2px;height:85%}.actions{gap:10px}.actions .pill{padding:10px 14px}}
+@media(max-width:760px){.cards{grid-template-columns:1fr;gap:20px}.cover{height:160px}.tilemain{padding:18px 20px}.tile h3{font-size:20px;min-height:unset}.by b{font-size:16px}.by,.tags{font-size:14px}.hero .art{display:none}.hero{grid-template-columns:1fr}.hero h1{font-size:clamp(40px,9vw,54px)}.hero p{max-width:35em}.finder input{width:100%}.tools{width:100%;flex-wrap:nowrap}.finder{min-width:0}.guide{margin-top:32px;padding:22px}.steps{grid-template-columns:1fr;gap:20px}}
+@media(max-width:680px){.hero{display:block;padding:32px 0;position:relative}.hero p{margin:18px 0 20px;line-height:1.75}.hero .art{display:block;width:36%;position:absolute;right:-5px;top:41px;background:transparent;mask-image:none;z-index:-1}.hero h1{font-size:clamp(32px,8vw,46px);line-height:1.32;margin:12px 0}.hero h1 .end{display:none}.hero .actions .pill{font-size:14px;padding:10px 14px}#library{padding-top:18px}.line{gap:10px}.cards{margin-top:16px}.line h2{font-size:22px}.serial{left:17px;top:16px;font-size:12px}.cover>svg{height:92%}.introBreak{display:none}}
+@media(max-width:379px){.hero .art{width:29%;top:59px}.hero .actions .pill{font-size:13px;padding:10px}.tags,.by{font-size:13px}}
+</style>
+</head>
+<body id="top">
+<div class="top"><div class="wrap barrow">
+<a class="brand" href="index.html" aria-label="每天一家公司首页"><svg viewBox="0 0 44 44" width="44" height="44" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+  <rect width="44" height="44" rx="11" fill="#192e32"/>
+  <path fill="#f5f1dd" d="M7 13 20.7 17V35L7 30.8zM37 13 23.3 17V35L37 30.8z"/>
+  <path d="M22 14 11 10.7 22 7l11 3.7z" fill="#ff7b46"/>
+  <path d="M11 26v-6m3 7V19m3 9v-5" stroke="#192e32" stroke-width="1.5"/>
+  <path d="m26.5 22 7-2m-7 6 7-2" stroke="#192e32" stroke-width="1.5"/>
+</svg><span><b>每天一家公司</b><small>ONE COMPANY A DAY</small></span></a>
+<nav class="links" aria-label="主菜单"><a class="wide" href="index.html#library">案例库</a><a href="index.html#guide">阅读指南</a><a class="pill quiet" href="https://github.com/ChengTang1205/one-company-a-day">GitHub <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></nav>
+</div></div>
+<main class="wrap">
+<div class="hero">
+<div><div class="kicker">互动商业案例　/　10–15 MIN</div>
+<h1>每天 15 分钟，<br>读懂<em>一家公司<svg viewBox="0 0 300 15" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10Q104-2 295 5Q301 6 296 10Q129 8 8 15Z" fill="#ff935b"/></svg></em><span class="end">。</span></h1>
+<p>从一份财报看懂一门生意。<br class="introBreak">亲手调一调数字，看看你的经营决策会赚还是亏。</p>
+<div class="actions"><a class="pill" href="costco.html">从第 1 期开始 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+<a class="pill quiet" href="apple.html#decision"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg> 最新决策题</a></div></div>
+<div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 544 340" fill="none" aria-hidden="true">
+ <defs>
+ <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#15363c" opacity=".4"/></pattern>
+ <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(37)"><path stroke="#142f34" d="M0 0V5" stroke-width="1.3"/></pattern>
+ </defs>
+ <g stroke="#1b3537" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M39 231 240 312 527 220 326 145Z" fill="url(#dots)" stroke="none"/>
+ <path d="m38 223 183 82q14 11 32 5l231-76-16-10-104-79z" fill="#193334"/>
+ <path d="M39 209v12l182 79q15 11 32 5l228-76v-10L285 136z" fill="#ff7344"/>
+ <path d="m48 195-5 21 185 79q12 7 27 1l218-74 3-18-175-60Z" fill="#fffaec"/>
+ <path d="m56 211 165 73m-130-62 124 54m41 13 170-58m-129 38 173-57" stroke-width="1.3"/>
+ <path d="m48 196 208-75c17-7 29-6 45 1l175 82-223 84c-10 4-20 3-29-2Z" fill="#f3ead6"/>
+ <path d="M31 186c55 11 142-70 204-56l21 8 212 58-197 72c-17 6-25 15-30 22-4-13-16-24-36-31z" fill="#fffdf7"/>
+ <path d="M31 186 207 257c17 7 26 16 34 33-12-7-24-10-47-20L42 203Z" fill="#e9e6d8"/>
+ <path d="M241 290c15-21 35-22 64-32l163-60 4 8-216 80Z" fill="#e4e0cc"/>
+ <path d="M231 279c-11-12-24-19-42-26L42 196m226 81 133-48" stroke-width="1.1"/>
+ <path d="M241 289q-3-10-17-20L57 197l-26-11c63 2 145-70 206-57l178 80c-61-12-129 48-174 80Z" fill="#fffdf7"/>
+ <path d="M239 287q11-15 34-22l173-63 22-6m-227 93C219 249 122 228 31 186" stroke-width="2.4"/>
+ <path d="m88 188 13-5 20 8-14 5z" fill="#ff7245"/><path d="m113 207 88 37m-76-41 70 29m-55-33 80 34m-75-41 18 8m37 16 34 14m-8 8 21 8" stroke-width="1.6"/>
+ <path d="m258 260 73-26m-90 20 37-12m23-9 15-6m-97 18 65-24" stroke-width="1.5"/>
+ <path d="m118 239 16 8-17 33-7-14-16 1Z" fill="#fa7141"/>
+ <g transform="translate(88 22) rotate(-9 176 97)">
+ <path d="M79 44 275 26l14 153-196 17z" stroke="none" fill="#183738" opacity=".11"/>
+ <rect x="66" y="24" width="211" height="158" rx="6" fill="#c3dfcf" transform="rotate(4 170 110)"/>
+ <rect x="57" y="14" width="211" height="158" rx="6" fill="#fffdf6"/>
+ <path d="M58 37h209" stroke-width="2"/>
+ <circle cx="69" cy="26" r="3" fill="#fc7247" stroke="none"/><circle cx="80" cy="26" r="3" fill="#f4c653" stroke="none"/><circle cx="91" cy="26" r="3" fill="#90c2ae" stroke="none"/>
+ <path d="M219 26h34" stroke-width="2"/>
+ <path d="M77 60h169M77 89h169M77 118h169M77 148h169M108 51v97m41-97v97m41-97v97m41-97v97" stroke-width="1" opacity=".17" stroke-dasharray="3 3"/>
+ <path d="M78 149v-27h24v27m12 0V98h24v51m12 0v-35h24v35m12 0V85h24v64m12 0V62h24v87" fill="#f5c75b"/>
+ <path d="M150 149v-35h24v35m48 0V62h24v87" fill="url(#hatch)"/>
+ <path d="M186 149V85h24v64m12 0V62h24v87" fill="#fb7643"/>
+ <path d="M76 149h174"/>
+ <path d="m80 99 44-30 37 21 64-44m-13-2 16-1-3 15" stroke-width="4"/>
+ </g>
+ <g transform="translate(339 104)">
+ <path d="M0 127V28l22-15h98l8 4v110Z" stroke="none" fill="url(#dots)"/>
+ <circle cx="42" cy="53" r="63" fill="#1b3537"/>
+ <path d="m88 90 11-11 50 48c7 7-9 28-19 18l-48-48Z" fill="#fff6df"/>
+ <path d="m109 89 43 40q8 9-4 20t-18 3L88 111Z" fill="#fb7140"/>
+ <path d="m98 119 19-19m-15 23 18-19" stroke-width="1.8"/>
+ <path d="M91 105 133 150q5 7 14 2l-11 7-7-3-42-45Z" fill="#193334" stroke="none"/>
+ <circle cx="44" cy="45" r="62" fill="#99c9b3"/>
+ <circle cx="44" cy="45" r="51" fill="#fffdf5"/>
+ <path d="M45 9a36 36 0 1 0 35 39H45Z" fill="#ff7644"/>
+ <path d="M45 48 13 64a36 36 0 0 0 67-16Z" fill="#f6c957"/>
+ <path d="M45 48 13 64a36 36 0 0 0 67-16Z" fill="url(#hatch)"/>
+ <path d="M52 1v39h39Q87 5 52 1Z" fill="#183738"/>
+ <path d="M19 13Q6 24 6 39" stroke="white" stroke-width="5"/>
+ </g>
+ <g transform="translate(49 111) rotate(-22)">
+ <path d="M0 0h56v66H0z" fill="#f7ca60"/><path d="M0 0h56v11H0z" fill="#ff7847"/>
+ <path d="M10 21h35M10 31h23M10 43h35M10 52h12" stroke-width="2.7"/>
+ </g>
+ <path d="m89 29 4 14 11 4-11 4-4 15-5-15-10-4 10-4zM459 53l4 11 11 4-11 3-4 13-4-13-10-3 10-4Z" fill="#ffc54e"/>
+ <path d="M117 72l-7-8m13 3-1-13m-14 25-10-3m327-42 9-12m-1 23 15-4m-31-13 1-13"/>
+ <path d="m22 118-9 1m14-11-10-6m470 49h21m-24-10 15-8m-15 26 13 6" stroke-width="2"/>
+ <circle cx="478" cy="102" r="4" fill="#fc7544"/><circle cx="57" cy="261" r="4" fill="#94c8b3"/>
+ </g>
+</svg></div></div>
+<section id="library" aria-labelledby="libraryTitle">
+<div class="line"><h2 id="libraryTitle">案例库<span id="count" aria-live="polite">3 篇</span></h2>
+<div class="tools"><label class="finder"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 20l-4.7-4.7M17 10A7 7 0 1 1 3 10a7 7 0 0 1 14 0Z"/></svg><input type="search" id="query" placeholder="搜索公司或概念" aria-label="搜索公司或概念"></label>
+<button class="pill quiet" type="button" id="saved" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg> 我的收藏</button></div></div>
+<p id="temporary" hidden>当前浏览器不支持持久保存，收藏仅在本页有效。</p>
+<div class="cards"><article class="tile melon" data-case="costco" data-search="Costco 开市客 年费涨 5 美元，能承受多少会员流失？ 会员零售 会员制 规模经济 续费率 Day 01 毛利率 会员费 获客成本 现金转换周期 AI">
+<div class="cover"><span class="serial">DAY 01</span><svg viewBox="0 0 260 186" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke="#183334" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.2">
+<ellipse cx="132" cy="160" rx="86" ry="6" fill="#183334" stroke="none" opacity=".14"/>
+<g transform="rotate(-7 140 95)">
+<path d="M39 38h32l23 90h100" stroke-width="6"/>
+<path d="M31 36h29" stroke="#183334" stroke-width="14"/><path d="M31 36h29" stroke="#fff8df" stroke-width="7"/>
+<path d="M92 82 76 21l34-5 26 66" fill="#fff9ec"/><path d="m76 21 18 11 16-16m-16 16 12 47m-24-37 15-2" stroke-width="2.3"/>
+<path d="M139 81c-3-23-11-64 9-64s13 46 14 60Z" fill="#ffc154"/><path d="m139 29 11 7m-12 9 11 6" stroke-width="2.4"/>
+<path d="m169 76 16-40 35 12-21 48" fill="#a0d4bb"/><path d="m181 45 34 12m-37-5 33 12" stroke-width="2"/>
+<path d="m76 60 147 5-25 54-109-9Z" fill="#fb7846"/><path d="m89 107 108 8 18-40-134-6" fill="#fff9e8"/>
+<path d="m85 83 123 6m-120 7 113 6m-100-32 5 38m17-37 1 39m22-39-4 40m26-39-6 40m28-38-10 39" stroke-width="2.4"/>
+<path d="m75 58 151 5-3 9L77 67Z" fill="#193334"/>
+<circle cx="106" cy="143" r="13" fill="#193334"/><circle cx="106" cy="143" r="6" fill="#fff7e4"/><circle cx="181" cy="143" r="13" fill="#193334"/><circle cx="181" cy="143" r="6" fill="#fff7e4"/>
+</g><path d="M31 102h29m-18 12h24m-5 11h15M211 16v16m-8-8h16" stroke-width="2.7"/>
+</svg>
+<button class="save" type="button" aria-label="收藏 Costco" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div>
+<div class="tilemain">
+<div class="by"><b>Costco</b><span>会员零售</span></div>
+<h3><a href="costco.html">年费涨 5 美元，能承受多少会员流失？</a></h3>
+<div class="tags"><span>会员制</span><span>规模经济</span><span>续费率</span></div>
+<a class="try" href="costco.html#decision"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg> 试算会员续费 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article>
+<article class="tile blue" data-case="visa" data-search="Visa 维萨 刷卡 100 加元，谁收走了手续费？ 数字支付 双边市场 网络效应 边际贡献 Day 02 手续费 AI">
+<div class="cover"><span class="serial">DAY 02</span><svg viewBox="0 0 260 186" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true" stroke="#183334" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="136" cy="162" rx="88" ry="6" fill="#183334" stroke="none" opacity=".14"/>
+<g transform="rotate(12 139 103)"><rect x="65" y="41" width="161" height="103" rx="12" fill="#fffdf0"/><path d="M66 59h159v18H66z" fill="#183334"/><path d="M135 92h73m-13 8h11"/></g>
+<g transform="rotate(-14 121 94)">
+<rect x="34" y="44" width="163" height="105" rx="12" fill="#183334"/><rect x="33" y="38" width="163" height="105" rx="12" fill="#648edd"/>
+<path d="M113 142c8-34 23-43 45-55 19-11 28-26 28-47m-54 102c5-16 17-31 33-40s25-15 31-25m-40 64 39-34m-18 34 18-14" opacity=".65" stroke="#fffdf0" stroke-width="1.8"/>
+<rect x="49" y="65" width="34" height="24" rx="5" fill="#f9c35b" stroke-width="2.2"/>
+<path d="M60 66v7l-4 4 4 4v7m12-22v7l4 4-4 4v7m-23-11h7m20 0h7" stroke-width="1.7"/>
+<path d="M49 105h19m11 0h19m11 0h19m11 0h19M49 122h44" stroke-width="5"/>
+<path d="M155 57q4 4 0 8m6-12q7 9 0 16m7-20q9 12 0 24" stroke-width="2.5"/>
+</g>
+<circle cx="191" cy="129" r="31" fill="#183334"/>
+<circle cx="195" cy="125" r="31" fill="#ffcc5f"/><circle cx="195" cy="125" r="24" stroke-width="1.5"/>
+<path d="M204 115c-20-11-26 7-11 9 16 2 12 19-8 10m10-27v35" stroke-width="3.5"/>
+<path d="M49 30v16m-8-8h16m154-15 6-9m3 18 13-4" stroke-width="2.5"/>
+</svg>
+<button class="save" type="button" aria-label="收藏 Visa" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div>
+<div class="tilemain">
+<div class="by"><b>Visa</b><span>数字支付</span></div>
+<h3><a href="visa.html">刷卡 100 加元，谁收走了手续费？</a></h3>
+<div class="tags"><span>双边市场</span><span>网络效应</span><span>边际贡献</span></div>
+<a class="try" href="visa.html#decision"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg> 试算交易返还 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article>
+<article class="tile mint" data-case="apple" data-search="Apple 苹果 苹果该花多少钱，让你换用 iPhone？ 消费电子 品牌溢价 转换成本 卡方检验 Day 03 毛利率 获客成本 卡方检验 AI">
+<div class="cover"><span class="serial">DAY 03</span><svg viewBox="0 0 260 186" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke="#183334" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="129" cy="165" rx="74" ry="6" fill="#183334" opacity=".14" stroke="none"/>
+<g transform="rotate(14 129 93)">
+<rect x="79" y="20" width="88" height="145" rx="16" fill="#193334"/>
+<rect x="84" y="15" width="88" height="145" rx="16" fill="#f9f6e7"/>
+<rect x="90" y="21" width="76" height="133" rx="11" fill="#65b7a7" stroke-width="2"/>
+<path d="M91 104c31-3 68-24 74-59m-74 77c33-4 61-21 74-49m-74 67c40-10 60-24 74-40m-59 54 59-32" stroke-width="1.4" stroke="#e7faf0"/>
+<path d="M117 29h23" stroke-width="7"/><path d="M116 147h24"/>
+<path d="m101 94 17-17 10 7 23-31m-11 1 12-2v13" stroke-width="4"/>
+</g>
+<g transform="rotate(-13 177 115)">
+<path d="m123 116 21-26h69v52h-69Z" fill="#ff7949"/><circle cx="140" cy="116" r="4" fill="#fff7e7"/>
+<path d="M127 100c-30-12-42 15-18 22 11 3 22 0 30-5" stroke-width="2.3"/>
+<path d="m172 130 21-29" stroke-width="4"/><circle cx="170" cy="108" r="6" fill="#fff8e7"/><circle cx="195" cy="123" r="6" fill="#fff8e7"/>
+</g>
+<path d="M56 37 60 51 73 55 60 59 56 73 52 59 39 55 52 51ZM215 48l3 10 9 3-9 3-3 11-3-11-9-3 9-3Z" fill="#f9c752" stroke-width="2.5"/>
+<path d="M78 32 74 20m-6 14-9-9m-12 89-14 4m21 6-10 11" stroke-width="2.6"/>
+</svg>
+<button class="save" type="button" aria-label="收藏 Apple" aria-pressed="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div>
+<div class="tilemain">
+<div class="by"><b>Apple</b><span>消费电子</span></div>
+<h3><a href="apple.html">苹果该花多少钱，让你换用 iPhone？</a></h3>
+<div class="tags"><span>品牌溢价</span><span>转换成本</span><span>卡方检验</span></div>
+<a class="try" href="apple.html#decision"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg> 试算换机补贴 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div></article></div>
+<div id="empty" hidden><p></p><button class="pill quiet" type="button">查看全部案例</button></div>
+</section>
+<section id="guide" class="guide"><h2>一篇案例，怎么读？</h2>
+<div class="steps">
+<div><b><span>01</span>看懂一笔交易</b><p>从顾客的付款开始，找出谁在付钱，公司给了什么，哪些钱能留得下来。</p></div>
+<div><b><span>02</span>跟着财报算一次</b><p>选一个指标复算，打开旁边的年报链接，核对年份、单位和分母。</p></div>
+<div><b><span>03</span>坐到 CEO 的位置上</b><p>先做选择，再调参数找出盈亏分界。最后用复习卡说说什么会让你改主意。</p></div>
+</div></section>
+</main>
+<footer class="foot wrap"><div><strong>每天一家公司</strong>　独立学习项目，含 AI 辅助整理。<br>资料以原始披露为准。练习参数为教学假设，不构成投资建议。</div>
+<a class="mini" href="https://github.com/ChengTang1205/one-company-a-day/issues">建议选题或纠错 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+<script>
+(() => {
+  const cards = [...document.querySelectorAll('.tile')];
+  const query = document.querySelector('#query');
+  const onlySaved = document.querySelector('#saved');
+  const empty = document.querySelector('#empty');
+  const count = document.querySelector('#count');
+  const storageKey = 'company-a-day:bookmarks';
+  const bookmarks = new Set();
+  try {
+    const ids = JSON.parse(localStorage.getItem(storageKey) || '[]');
+    if (Array.isArray(ids)) ids.forEach(id => bookmarks.add(id));
+  } catch {}
+  function show() {
+    const keyword = query.value.trim().toLowerCase();
+    const saved = onlySaved.getAttribute('aria-pressed') === 'true';
+    let matches = 0;
+    cards.forEach(card => {
+      const marked = bookmarks.has(card.dataset.case);
+      const button = card.querySelector('.save');
+      button.setAttribute('aria-pressed', String(marked));
+      button.title = marked ? '取消收藏' : '收藏本篇';
+      card.hidden = (saved && !marked) || !card.dataset.search.toLowerCase().includes(keyword);
+      if (!card.hidden) matches++;
+    });
+    count.textContent = matches + ' 篇';
+    empty.hidden = !!matches;
+    empty.querySelector('p').textContent = saved && !keyword ? '还没有收藏。点案例封面右上方的书签，就能留到下次读。' : '没有匹配的案例，试试公司名或“毛利率”等关键词。';
+  }
+  cards.forEach(card => {
+    const id = card.dataset.case;
+    card.querySelector('.save').addEventListener('click', () => {
+      if (bookmarks.has(id)) bookmarks.delete(id); else bookmarks.add(id);
+      try { localStorage.setItem(storageKey, JSON.stringify([...bookmarks])); }
+      catch { document.querySelector('#temporary').hidden = false; }
+      show();
+      if (card.hidden) onlySaved.focus();
+    });
+  });
+  query.addEventListener('input', show);
+  onlySaved.addEventListener('click', () => {
+    onlySaved.setAttribute('aria-pressed', String(onlySaved.getAttribute('aria-pressed') !== 'true'));
+    show();
+  });
+  empty.querySelector('button').addEventListener('click', () => {
+    query.value = '';
+    onlySaved.setAttribute('aria-pressed', 'false');
+    show();
+    query.focus();
+  });
+  show();
+})();
+</script>
+</body>
+</html>

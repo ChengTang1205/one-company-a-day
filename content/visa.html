@@ -1,0 +1,175 @@
+<section>
+<h2><span>01</span>谁提供信用额度，谁传递支付指令？</h2>
+<p>Visa（纽约证券交易所代码 V）经营全球支付网络。2026 财年，它的业务覆盖超过 200 个国家和地区，客户中有超过 1.4 万家金融机构。信用卡上通常同时印着银行名称和支付网络标识，背后有两套分工。</p>
+<p><strong>发卡机构</strong>为持卡人核定额度、出具账单，并承担相应的信贷风险。<strong>Visa</strong>为金融机构提供网络接入、交易处理等服务，主要向发卡机构和帮助商户收款的收单机构收费。商户支付的手续费，有多少会计入 Visa 的收入？</p>
+<p class="caption">业务与交易流程详见 <a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">Visa 2026 财年 10-K，第 4、7 页</a>。</p>
+</section>
+
+<section>
+<h2><span>02</span>把一笔交易拆成两条线</h2>
+<p><strong>第一条是信息流。</strong>以一笔通过 VisaNet 处理的交易为例。顾客在鞋店刷卡，鞋店把授权请求交给收单机构。收单机构通过 VisaNet 把请求送到发卡行，发卡行检查额度、判断是否批准，再沿原路返回结果。收银台显示“已批准”，代表授权成功。银行间还有清算和结算要完成。</p>
+<p><strong>第二条是资金流。</strong>清算确定各方应收应付多少，结算完成资金划拨。下面列出一笔交易涉及的款项，实际结算时金融机构可以汇总多笔交易后按净额划拨。</p>
+<p>假设顾客在多伦多用加拿大本地发行的 Visa Classic 消费信用卡买鞋，收单机构也在加拿大。交易符合普通 Electronic（持卡到店并完成电子授权）档，不适用小商户等优惠费率。<strong>商户手续费率 2% 为教学假设</strong>，交换费率和收单服务费率取自 Visa 加拿大公开费率表。以下金额均为加元。</p>
+<div class="slip">
+<div class="pair"><strong>消费者信用卡账单</strong><b>100.00</b></div>
+<div class="pair"><span>发卡行留存交换费，按 1.25% 算</span><b>1.25</b></div>
+<div class="pair"><span>发卡行应付给收单机构</span><b>98.75</b></div>
+<div class="pair"><span>收单机构付给鞋店，已扣 2% 手续费</span><b>98.00</b></div>
+<div class="pair cap"><span>收单机构付给 Visa 的收单服务费，按 0.09% 算</span><b>0.09</b></div>
+<div class="pair"><span>收单机构余额，尚未扣除其他费用和成本</span><b>0.66</b></div>
+</div>
+<p class="caption">可以核对 <a href="https://www.visa.ca/content/dam/VCOM/regional/na/canada/Support/Documents/visa-canada-interchange-rates.pdf#page=5">Visa 加拿大交换费表第 5 页</a>、<a href="https://www.visa.ca/content/dam/VCOM/regional/na/canada/Support/Documents/visa-canada-acquiring-network-assessment%20Fees.pdf">收单网络费表</a>和<a href="https://www.visa.ca/en_CA/support/small-business/interchange.html">四方交易说明</a>。实际费率取决于市场、合同、卡种和交易条件。</p>
+<p><strong>这笔交易中，可以核实的一项 Visa 收费为 0.09 加元。</strong>在这份简化账单中，2.00 − 1.25 − 0.09 ＝ 0.66 加元。发卡行获得 1.25 加元交换费，收单机构还余 0.66 加元。Visa 制定默认交换费率，交换费归发卡行。两家机构还可能向 Visa 支付其他费用，并按合同获得激励。仅凭商店小票，无法确定 Visa 在这笔交易中的全部净收入。</p>
+<details><summary>换成 Visa Infinite，商户仍付 2%，哪一方的收入先变？</summary>
+<p>同一费率表中，Infinite 普通 Electronic 档的交换费率是 1.57%。发卡行多收 0.32 加元，Visa 这项 0.09 加元的收单服务费不变。在商户费率固定的假设下，收单机构的余额从 0.66 降到 0.34 加元。收单机构给商户报价时，就要预估顾客会用什么卡。</p></details>
+</section>
+
+<section>
+<h2><span>03</span>从一笔交易回到全年利润表</h2>
+<p>试想两家商户，一家收了一笔 1,000 美元的货款，另一家收了 100 笔 10 美元的咖啡钱。两家的支付总额相同，后者的交易笔数却是前者的 100 倍。这两个指标分别影响 Visa 的不同收入来源。</p>
+<p>服务收入主要跟支付金额有关，通常参考上一季度支付额。数据处理收入更受交易笔数影响，也包括部分增值服务。跨境处理和货币兑换带来国际交易收入，咨询、品牌授权等带来其他收入。</p>
+<table aria-label="Visa 两个财年收入与利润比较">
+<thead><tr><th>项目（金额为亿美元）</th><th>2025 财年</th><th>2026 财年</th></tr></thead>
+<tbody>
+<tr><td>服务收入</td><td>175.39</td><td>199.18</td></tr>
+<tr><td>数据处理收入</td><td>199.93</td><td>233.74</td></tr>
+<tr><td>国际交易收入</td><td>141.66</td><td>152.51</td></tr>
+<tr><td>其他收入</td><td>40.53</td><td>56.77</td></tr>
+<tr><td>客户激励（抵减项）</td><td>−157.51</td><td>−183.17</td></tr>
+<tr class="em"><td>净营收</td><td>400.00</td><td>459.03</td></tr>
+<tr><td>营业利润</td><td>239.94</td><td>281.10</td></tr>
+<tr><td>净利润</td><td>200.58</td><td>235.04</td></tr>
+<tr class="em"><td>实际处理量（亿笔）</td><td>2,575.45</td><td>2,813.31</td></tr>
+</tbody></table>
+<p class="caption">两个财年均截至当年 9 月 30 日。财务数据按美国通用会计准则（GAAP）编制，处理量含支付和现金交易。可查 <a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">10-K，第 41–44、59、69 页</a>及<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm">全年业绩公告</a>。</p>
+<p>观察净营收时，值得单独看一行<strong>客户激励</strong>。Visa 会给银行、商户等合作方提供激励，争取更多交易、扩大受理范围。2026 财年四类收入合计 642.20 亿美元，扣除 183.17 亿美元客户激励后，确认净营收 459.03 亿美元。换算下来，每 100 美元抵减前收入对应约 28.52 美元的激励。续约时，即便交易量增加，激励条款也会直接影响 Visa 能留下多少钱。</p>
+<h3>财报练习 · 利润率上升一定代表效率提高吗？</h3>
+<p class="eq">2026 财年营业利润率 ＝ 281.10 ÷ 459.03 ≈ <strong>61.24%</strong><br>2026 财年净利率 ＝ 235.04 ÷ 459.03 ≈ <strong>51.20%</strong></p>
+<p>换句话说，Visa 每确认 100 美元净营收，最终约有 51.20 美元净利润。消费者刷掉的 100 美元是商品价款，和这里的营收分母完全不同。</p>
+<p>2025 财年营业利润率约为 59.99%。利润率提高了约 1.25 个百分点，看起来像是交易越多、成本摊得越薄。先看一眼<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">年报第 44 页的诉讼拨备</a>。这项费用从 25.62 亿降至 17.64 亿美元，少了 7.98 亿。</p>
+<details open><summary>把两年的诉讼拨备分别加回，再算一次</summary>
+<p>2025 财年为（239.94 ＋ 25.62）÷ 400.00 ＝ <strong>66.39%</strong>。<br>2026 财年为（281.10 ＋ 17.64）÷ 459.03 ≈ <strong>65.08%</strong>。</p>
+<p>加回诉讼拨备后，营业利润率反而下降了约 1.31 个百分点。这项教学测算只隔离了一个因素，与公司公布的调整口径不同。诉讼有真实的经济成本，分析时仍要考虑。仅凭一年报表利润率上升，还不足以证明运营效率提高。</p></details>
+</section>
+
+<section>
+<h2><span>04</span>为什么商户和银行都愿意加入？</h2>
+<p>一家新支付公司承诺把商户手续费减半。鞋店老板可能会问，“进店的顾客，有几个能用它付款？”消费者的问题刚好相反，“这张卡在几家店能用？”</p>
+<p>这就是<strong>双边市场的跨边网络效应</strong>。更多持卡人让商户更愿意受理，更多受理点又让这张卡对消费者更有用。发卡行借此吸引客户，收单机构借此服务商户。四方描述的是交易角色，双边描述的是消费端和商户端如何相互创造需求。<a href="https://www.bis.org/publications/aer-2020/central-banks-payments-digital-era">国际清算银行对支付网络的讨论</a>也解释了这种相互依赖。</p>
+<p><strong>规模经济是另一件事。</strong>同一套技术、规则和管理体系能服务大量机构。只要固定成本的增长慢于交易量，每笔分摊的固定成本就会下降。网络效应解释客户为什么愿意加入，规模经济解释服务这些客户的平均成本为什么有机会下降。</p>
+<p>网络优势也有边界。2026 财年，Visa 品牌支付和现金交易约 3,550 亿笔，Visa 自己处理约 2,813 亿笔。部分交易由其他网络处理。看到卡片上的 Visa 标志，还要问一句，实际处理交易的是谁？这会影响 Visa 可以收取哪类费用。见<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">年报第 4、7 页</a>。</p>
+</section>
+
+<section>
+<h2><span>05</span>下一轮增长从哪里来？</h2>
+<p><strong>支付习惯。</strong>消费者从现金转向电子支付，网络有机会处理更多笔交易。2026 财年 Visa 处理笔数增长约 9%，数据处理收入增长 17%。公司还将差距归因于部分调价、增值服务和跨境交易占比提高。用笔数增长直接预测全部收入，容易低估业务结构变化的影响。</p>
+<p><strong>跨境消费。</strong>持卡人用本地发行的卡在境外商户购物，可能产生跨境处理需求。按固定汇率计算，Visa 全年跨境支付额增长 13%，剔除欧洲内部交易后增长 12%。同期国际交易收入增长 8%。交易金额、交易结构、汇率和费率都要分开看。见<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm">全年业绩公告第 3 页</a>。</p>
+<p><strong>向既有客户提供更多服务。</strong>如果银行的系统把一笔真实消费误判成欺诈，顾客可能换张卡，商户也可能丢掉订单。帮助银行减少误拒，同时控制欺诈损失，是有机会单独收费的能力。Visa 的增值服务收入从约 109 亿增至 142 亿美元。公司披露同比增长 31%，公开金额已四舍五入。其中包含发卡解决方案、咨询和营销等多项服务，已经计入上面的收入分类，不能再加一次。见<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">年报第 43 页和收入附注</a>。</p>
+</section>
+
+<section>
+<h2><span>06</span>哪些情况会削弱这门生意？</h2>
+<ul>
+<li><strong>大型合作方要求更多让利。</strong>交易量增长也会带动客户激励增加。要比较扣完激励后的净收入和新增服务成本，才能判断续约值不值。</li>
+<li><strong>支付路径发生变化。</strong>顾客用手机付款，背后可能仍在刷 Visa 卡，也可能通过银行账户直接转账。判断竞争威胁要追踪钱最终走哪条路径。</li>
+<li><strong>规则变化和信任受损。</strong>交换费争议、交易路由规则、系统故障及欺诈都可能改变参与者的成本和选择。Visa 通常不负担持卡人贷款违约风险，但在特定情况下承担机构之间的结算保障风险。</li>
+</ul>
+<p class="caption">风险依据为 <a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm">10-K 的 Item 1A 及结算风险披露</a>。以上观察角度为本期分析。</p>
+</section>
+
+<section id="decision">
+<h2><span>07</span>CEO 决策题 · 交易多两成，合同签不签？</h2>
+<div class="ask"><strong>先用 30 秒做决定。</strong>假设一家银行每年带来 1 亿笔交易，每笔收入扣除可变成本后，能为支付网络贡献 0.10 美元。续签原合同，预计交易量不变。银行提出新条件，要求每笔返还 0.02 美元，预计交易量可增加 20%。你会签吗？</div>
+<p>先确认合同里的一句话。这 2 美分是返给<strong>全部交易</strong>，还是只返给<strong>超过原有 1 亿笔的部分</strong>？</p>
+<div class="exercise">
+<div class="caption">虚构合同 · 一年期 · 美元 · 固定成本和其他条件不变</div>
+<div class="pair"><label for="gain">交易量增幅</label><output id="gainOut" for="gain">20%</output></div>
+<input id="gain" type="range" min="0" max="60" step="1" value="20">
+<div class="pair"><label for="rebate">每笔返还金额</label><output id="rebateOut" for="rebate">2 美分</output></div>
+<input id="rebate" type="range" min="0" max="5" step="1" value="2">
+<div class="caption">原合同年度贡献为 1,000 万美元</div>
+<div class="compare" aria-live="polite">
+<div>全部交易返还<b id="all">960 万美元</b><small id="allDiff">少 40 万美元</small></div>
+<div>仅新增交易返还<b id="extra">1,160 万美元</b><small id="extraDiff">多 160 万美元</small></div>
+</div>
+<div id="threshold" class="caption" aria-live="polite">全部交易返还时，交易量需增长 25% 才能持平。</div>
+<div class="pair"><button type="button" id="reset">恢复初始假设</button></div>
+</div>
+<p class="caption">参数只为理解合同结构而设，与上面的加拿大费率例子相互独立。年度贡献指扣除可变成本和本次返还后的余额，尚未扣除固定成本和税费。</p>
+<details><summary>参考决策 · 哪些条件值得重新谈判？</summary>
+<p>按初始条件，我会争取只奖励新增交易。每笔都返还时，新增 2,000 万笔每笔贡献 8 美分，共增加 160 万美元。但原来的 1 亿笔每笔也要让出 2 美分，损失 200 万美元，合计少 40 万美元。仅返增量就能保住这 200 万美元。</p>
+<p>若每笔都返还，1,000 万美元除以每笔 0.08 美元，需要 1.25 亿笔才能持平。若银行愿意承诺显著超过 1.25 亿笔的可验证最低交易量，或有可靠证据表明不签约会丢掉大量原有交易，我会重新评估。还要核查新增交易是否只是从 Visa 的其他合作银行转过来。</p>
+</details>
+</section>
+
+<section>
+<h2><span>08</span>产品实践 · 银行的 AI 问答助手该怎么收费？</h2>
+<p>假设银行准备续签一款 AI 投资产品问答助手的采购合同，要求每次调用的价格降低 20%，承诺调用量增长 20%。即便兑现承诺，收入也只有原来的 80% × 120% ＝ 96%。再看客户体验。一个人多问了三次，可能只是因为第一次没得到有用的回答。</p>
+<p>可以选一个高频场景，例如客户问“两只基金的费率有什么区别”。先明确什么算一次解决，要求数字正确、能追溯到最新版产品文件、用户无需重复追问。在准确率不下降的前提下，比较上线前后每千次咨询节省的人工复核时间，再谈增量奖励。</p>
+<p>另一个值得自测的问题是，第二家银行接入后，第一家银行得到了什么？如果供应商为每家银行分摊的开发成本下降，这是规模经济。如果更多机构采用同一套产品数据标准，促使更多基金公司按这个标准提供资料，早期银行也能因此覆盖更多产品，这才有跨边网络效应的可能。</p>
+</section>
+
+<section>
+<h2>复习卡片 · Visa</h2>
+<div class="recap">
+<div><b>公司与行业</b><span>Visa（纽交所代码 V），全球支付网络与金融科技。</span></div>
+<div><b>商业模式</b><span>向发卡、收单等机构提供网络接入、交易处理、跨境和增值服务。</span></div>
+<div><b>竞争优势</b><span>商户和持卡人互相吸引，金融机构共享规则与基础设施。</span></div>
+<div><b>财务指标</b><span>2026 财年净营收 459.03 亿美元，净利率 51.20%。</span></div>
+<div><b>经营指标</b><span>实际处理 2,813.31 亿笔，客户激励占抵减前收入约 28.52%。</span></div>
+<div><b>主要风险</b><span>客户议价、交易分流、监管诉讼、网络与结算风险。</span></div>
+<div><b>CEO 决策</b><span>给全部交易或只给新增交易返还，成本相差多少？如果不签，原来的交易还在吗？</span></div>
+<div><b>实践启发</b><span>为可验证的新增价值设计奖励，追踪每次有效解决问题的成本。</span></div>
+<div><b>关键概念</b><span>交换费、商户手续费、网络费、跨边网络效应、规模经济、边际贡献。</span></div>
+</div>
+<p><strong>一分钟自测</strong>　为什么一家公司可以制定交换费率，却没有收到这笔交换费？</p>
+</section>
+
+<script>
+(() => {
+  const get = id => document.getElementById(id);
+  const controls = [get('gain'), get('rebate')];
+  const money = value => value.toLocaleString('zh-CN') + ' 万美元';
+
+  // 交易量以百万笔计，每笔贡献以美分计，相乘得到万美元。
+  const volume = 100;
+  const perTransaction = 10;
+  const baseline = volume * perTransaction;
+
+  function difference(value) {
+    if (value === baseline) return '与原合同持平';
+    return (value > baseline ? '多 ' : '少 ') + money(Math.abs(value - baseline));
+  }
+
+  function update() {
+    const gain = Number(get('gain').value);
+    const rebate = Number(get('rebate').value);
+    const added = volume * gain / 100;
+    const margin = perTransaction - rebate;
+    const all = (volume + added) * margin;
+    const extra = baseline + added * margin;
+    get('gainOut').textContent = gain + '%';
+    get('rebateOut').textContent = rebate + ' 美分';
+    get('gain').setAttribute('aria-valuetext', gain + '%');
+    get('rebate').setAttribute('aria-valuetext', rebate + ' 美分');
+    get('all').textContent = money(all);
+    get('extra').textContent = money(extra);
+    get('allDiff').textContent = difference(all);
+    get('extraDiff').textContent = difference(extra);
+
+    const threshold = rebate * 100 / margin;
+    const percent = (Number.isInteger(threshold) ? '' : '约 ') + Number(threshold.toFixed(2)) + '%';
+    get('threshold').textContent = rebate === 0
+      ? '没有返还时，两种合同的结果相同。'
+      : '全部交易返还时，交易量需增长 ' + percent + ' 才能持平。'
+        + (threshold > Number(get('gain').max) ? '这一门槛超出了滑块的范围。' : '');
+  }
+
+  for (const control of controls) control.addEventListener('input', update);
+  get('reset').addEventListener('click', () => {
+    for (const control of controls) control.value = control.defaultValue;
+    update();
+  });
+  update();
+})();
+</script>

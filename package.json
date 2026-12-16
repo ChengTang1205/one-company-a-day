@@ -1,0 +1,16 @@
+{
+  "name": "one-company-a-day",
+  "version": "1.0.0",
+  "private": true,
+  "description": "每天一家公司 · 用公开财报练习经营决策",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/test.mjs scripts/calculations.test.mjs",
+    "check": "npm run build && npm test",
+    "preview": "node scripts/preview.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

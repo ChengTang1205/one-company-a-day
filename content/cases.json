@@ -1,0 +1,41 @@
+[
+  {
+    "id": "costco",
+    "company": "Costco",
+    "localName": "开市客",
+    "industry": "会员零售",
+    "date": "2026-12-14",
+    "title": "年费涨 5 美元，能承受多少会员流失？",
+    "intro": "年费从 60 美元涨到 65 美元，哪怕少几个人续费，会员费收入仍可能增加。可那些离开的顾客，原本还会在店里买多少东西？",
+    "concepts": ["会员制", "规模经济", "续费率"],
+    "exercise": "试算会员续费",
+    "art": "cart",
+    "color": "melon"
+  },
+  {
+    "id": "visa",
+    "company": "Visa",
+    "localName": "维萨",
+    "industry": "数字支付",
+    "date": "2026-12-15",
+    "title": "刷卡 100 加元，谁收走了手续费？",
+    "intro": "在多伦多买了一双鞋，信用卡账单上有 100 加元，鞋店却只收到 98 加元。剩下的 2 加元，Visa 到底拿了多少？",
+    "concepts": ["双边市场", "网络效应", "边际贡献"],
+    "exercise": "试算交易返还",
+    "art": "card",
+    "color": "blue"
+  },
+  {
+    "id": "apple",
+    "company": "Apple",
+    "localName": "苹果",
+    "industry": "消费电子",
+    "date": "2026-12-16",
+    "title": "苹果该花多少钱，让你换用 iPhone？",
+    "intro": "假设你在香港负责吸引新用户。团队向首次购买 iPhone 的顾客每人补贴 500 港元，成交率从 10% 升至 12.5%。财务部门却建议暂停推广。你会听谁的？",
+    "concepts": ["品牌溢价", "转换成本", "卡方检验"],
+    "exercise": "试算换机补贴",
+    "art": "phone",
+    "color": "mint"
+  }
+]
