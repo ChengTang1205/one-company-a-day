@@ -99,7 +99,7 @@ function home() {
 <div class="tools"><label class="finder">${icon('search')}<input type="search" id="query" placeholder="搜索公司或概念" aria-label="搜索公司或概念"></label>
 <button class="pill quiet" type="button" id="saved" aria-pressed="false">${icon('book')} 我的收藏</button></div></div>
 <p id="temporary" hidden>当前浏览器不支持持久保存，收藏仅在本页有效。</p>
-<div class="cards">${days.map(tile).join('\n')}</div>
+<div class="cards">${days.slice().reverse().map(tile).join('\n')}</div>
 <div id="empty" hidden><p></p><button class="pill quiet" type="button">查看全部案例</button></div>
 </section>
 <section id="guide" class="guide"><h2>一篇案例，怎么读？</h2>

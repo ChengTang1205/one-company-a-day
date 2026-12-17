@@ -15,6 +15,19 @@ test('目录和已构建文件一致，提交内容可以直接使用', () => {
   for (const [name,html] of pages) assert.ok(read(name)===html, name+' 与源码不同，请运行 npm run build');
 });
 
+test('首页优先展示最新一期，保留首期入口及顺序阅读导航', () => {
+  const home = pages.get('index.html');
+  const ids = files.map(item=>item.id);
+  assert.deepEqual([...home.matchAll(/data-case="([^"]+)"/g)].map(m=>m[1]), ids.slice().reverse());
+  const hero = home.split('<section id="library"')[0];
+  assert.ok(hero.includes('href="'+ids[0]+'.html"'));
+  assert.ok(hero.includes('href="'+ids.at(-1)+'.html#decision"'));
+  for(let i=1;i<ids.length;i++) {
+    assert.ok(pages.get(ids[i-1]+'.html').includes('href="'+ids[i]+'.html"'));
+    assert.ok(pages.get(ids[i]+'.html').includes('href="'+ids[i-1]+'.html"'));
+  }
+});
+
 for(const [name,html] of pages) {
   test(name+' · 离线资源、内部链接与公开内容', () => {
     const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);

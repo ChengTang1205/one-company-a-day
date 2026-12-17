@@ -37,5 +37,18 @@
     "exercise": "试算换机补贴",
     "art": "phone",
     "color": "mint"
+  },
+  {
+    "id": "nvidia",
+    "company": "NVIDIA",
+    "localName": "英伟达",
+    "industry": "半导体",
+    "date": "2026-12-17",
+    "title": "算力便宜 30%，还用英伟达吗？",
+    "intro": "假设你的金融科技公司每年花 100 万美元租用英伟达 GPU。另一家平台给出七折报价，采购经理说每年能省 30 万美元。工程师问，同样一小时，能交付多少份合格的答案？",
+    "concepts": ["CUDA", "转换成本", "净现值"],
+    "exercise": "试算算力迁移",
+    "art": "chip",
+    "color": "melon"
   }
 ]

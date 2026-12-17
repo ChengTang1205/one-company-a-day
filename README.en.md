@@ -11,6 +11,7 @@
 | [Costco](https://chengtang1205.github.io/one-company-a-day/costco.html#decision) | How many members could a warehouse club lose before a $5 fee increase stops paying off? |
 | [Visa](https://chengtang1205.github.io/one-company-a-day/visa.html#decision) | Should a volume rebate apply to all transactions or just the additional ones? |
 | [Apple](https://chengtang1205.github.io/one-company-a-day/apple.html#decision) | A subsidy lifts conversion from 10% to 12.5% in a hypothetical experiment. Should the team roll it out? |
+| [NVIDIA](https://chengtang1205.github.io/one-company-a-day/nvidia.html#decision) | Would a 30% cut in hourly GPU rates justify spending $300,000 to switch platforms? |
 
 The cases cite filings and official fee schedules alongside the figures. The simulated contracts and experiments are teaching examples. The review cards cover concepts such as contribution margin, network effects, and incremental acquisition costs.
 

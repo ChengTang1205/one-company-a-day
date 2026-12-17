@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>算力便宜 30%，还用英伟达吗？ | 每天一家公司</title>
+<meta name="description" content="假设你的金融科技公司每年花 100 万美元租用英伟达 GPU。另一家平台给出七折报价，采购经理说每年能省 30 万美元。工程师问，同样一小时，能交付多少份合格的答案？">
+<meta property="og:title" content="算力便宜 30%，还用英伟达吗？ | 每天一家公司">
+<meta property="og:description" content="假设你的金融科技公司每年花 100 万美元租用英伟达 GPU。另一家平台给出七折报价，采购经理说每年能省 30 万美元。工程师问，同样一小时，能交付多少份合格的答案？">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://chengtang1205.github.io/one-company-a-day/nvidia.html">
+<meta property="og:url" content="https://chengtang1205.github.io/one-company-a-day/nvidia.html">
+<meta property="og:image" content="https://chengtang1205.github.io/one-company-a-day/assets/share.png">
+<meta property="og:image:alt" content="每天一家公司 · 互动商业案例">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2044%2044%22%20width%3D%2244%22%20height%3D%2244%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20fill%3D%22none%22%20aria-hidden%3D%22true%22%3E%0A%20%20%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%2211%22%20fill%3D%22%23192e32%22%2F%3E%0A%20%20%3Cpath%20fill%3D%22%23f5f1dd%22%20d%3D%22M7%2013%2020.7%2017V35L7%2030.8zM37%2013%2023.3%2017V35L37%2030.8z%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M22%2014%2011%2010.7%2022%207l11%203.7z%22%20fill%3D%22%23ff7b46%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M11%2026v-6m3%207V19m3%209v-5%22%20stroke%3D%22%23192e32%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%3Cpath%20d%3D%22m26.5%2022%207-2m-7%206%207-2%22%20stroke%3D%22%23192e32%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f32;--dim:#546661;--line:#d7ddd5;--paper:#fbfaf4;--orange:#e95126;--cream:#fffef9;--green:#096757;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body,h1,h2,h3,p,figure{margin:0}a{color:inherit;text-decoration:none}input,button{color:inherit;font:inherit}button{cursor:pointer}button,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #2574af;outline-offset:4px}svg{display:block}
+.wrap{max-width:1180px;width:calc(100% - 112px);margin:0 auto}
+.top{border-bottom:1px solid var(--line)}.barrow,.brand,.links,.actions,.pill,.foot,.line,.mini,.kicker,.tools{display:flex;align-items:center}
+.barrow,.foot,.line{justify-content:space-between}.barrow{height:84px}.brand{gap:11px;line-height:1.18;flex-shrink:0}
+.brand b{font-size:20px;letter-spacing:.025em;display:block;font-weight:750}.brand small{font:650 10px/1.25 var(--mono);letter-spacing:.155em;display:block;margin-top:4px}
+.links{gap:32px;font-weight:550;font-size:14px}.links a:hover,.foot a:hover,.mini:hover{color:#ae391d}
+.pill,.mini{gap:8px;white-space:nowrap;justify-content:center}.pill{padding:11px 21px;border:1.5px solid var(--ink);border-radius:9px;background:var(--ink);color:white;font-size:15px;font-weight:580}
+.pill:hover{background:#28504d}.pill.quiet{background:transparent;color:var(--ink);border-color:#a8b4ab}.pill.quiet:hover,.pill.quiet[aria-pressed=true]{background:#efece1}
+.links .pill{padding:6px 13px;font-size:14px}
+.icon{width:18px;height:18px;flex:none}
+.kicker{font:600 12px/1.4 var(--mono);letter-spacing:.1em;gap:9px;color:#9b381b}.kicker:before{content:'';display:block;height:2px;width:24px;background:var(--orange)}
+.melon{--surface:#ffe1c6;--tone:#b63d18}.mint{--surface:#cfeadb;--tone:#146454}.blue{--surface:#d1e3f9;--tone:#244f8e}
+.foot{gap:20px;border-top:1px solid var(--line);padding:26px 0 34px;margin-top:56px;font-size:13px;line-height:1.75;color:var(--dim)}
+.foot strong{color:var(--ink)}.foot .mini{font-weight:600}.foot a{text-decoration:underline;text-underline-offset:4px}
+[hidden]{display:none!important}
+.sharebox{overflow-wrap:anywhere}
+@media(max-width:960px){.wrap{width:calc(100% - 64px)}}
+@media(max-width:680px){.wrap{width:calc(100% - 36px)}.barrow{height:68px}.brand{gap:7px}.brand svg{width:34px;height:34px}.brand b{font-size:16px}.brand small{font-size:8px}.links{gap:15px;font-size:13px}.links .pill{font-size:13px;padding:6px 9px}.links .pill svg,.links .wide{display:none}.foot{align-items:flex-start;flex-wrap:wrap;margin-top:34px}.pill{padding:10px 16px;font-size:14px}.kicker{font-size:11px}}
+@media(max-width:370px){.links{gap:10px}.links .pill{font-size:12px;padding:6px}.brand small{letter-spacing:.08em}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a,button,.tile{transition:background .16s,color .16s,box-shadow .16s,transform .16s}}
+:root{--navy:#102d4d;--teal:#00695f;--muted:#50677b;--line:#d1dfdf;--sky:#edf4fa;--sea:#edf8f4;--warm:#fff5dc}
+body{margin:0;color:#1d3245;background:#fbfaf6;font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:810px;padding:30px 28px 60px;margin:auto}header{padding:10px 0 24px;border-bottom:2px solid var(--navy)}
+.meta,.pair{display:flex;gap:12px;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.meta,.caption,small,footer{font-size:.83rem;color:var(--muted);line-height:1.65}
+.meta{font-weight:600;letter-spacing:.05em;border-top:5px solid var(--navy);padding-top:12px}
+h1,h2,h3,strong,summary{color:var(--navy)}h1{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.3;margin:24px 0 12px;letter-spacing:-.025em}
+h2{font-size:1.42rem;line-height:1.42;margin:0 0 14px}h2 span{color:var(--teal);font:600 1rem/1.4 ui-monospace,monospace;margin-right:12px}
+h3{font-size:1.12rem;margin:20px 0 6px}p{margin:10px 0}section{padding:26px 0;border-bottom:1px solid var(--line)}
+a{color:#07558a;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--teal)}
+.intro{font-size:1.1em;line-height:1.75;margin:0}.cap{color:var(--teal);font-weight:650}
+.slip,.ask,.exercise,.recap{background:white;padding:17px 21px;margin:18px 0;border:1px solid var(--line);border-radius:12px}
+.slip{border-top:4px solid var(--teal)}.slip .pair{gap:8px;flex-wrap:nowrap;padding:9px 0;border-bottom:1px dashed #c6d6d5}
+.pair b{white-space:nowrap;font-weight:600}.slip .pair:last-child{border:0}.slip .cap{font-size:.94em}
+.ask{background:var(--warm);border:0}.exercise{background:var(--sky);border:0}.recap{background:var(--sea);border:0}
+.recap div{display:grid;grid-template-columns:6.4em auto;gap:10px;margin:9px 0}.recap b{color:var(--teal)}
+ul,ol{padding-left:1.4em;margin:12px 0}li{margin:8px 0}li::marker{color:var(--teal);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:.95em;line-height:1.6;margin:12px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:right}
+th{color:var(--navy);background:var(--sky)}th:first-child,td:first-child{text-align:left}td:not(:first-child){white-space:nowrap}
+tr.em{font-weight:650;color:var(--teal);background:var(--sea)}
+details{padding:12px 0}summary{cursor:pointer;font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.eq{font-variant-numeric:tabular-nums;padding:10px 14px;background:var(--sea);border-left:3px solid var(--teal)}
+input[type=range]{width:100%;accent-color:var(--teal);cursor:pointer;height:32px;margin:0}
+.exercise .pair{font-weight:600;gap:4px;margin-top:10px}.exercise output{color:var(--teal)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:7px}
+.compare div{padding:12px;background:white;border-radius:8px}.compare b{display:block;font-size:1.32em;color:var(--navy)}
+.compare small{display:block}.caption{margin-top:8px}footer{padding-top:18px}
+@media(max-width:570px){main{padding:14px 16px 28px}body{font-size:16px}h2{font-size:1.22rem}
+th,td{padding:8px 3px}table{font-size:.82rem}.slip,.exercise,.recap,.ask{padding:12px}.compare div{padding:10px}.meta{gap:5px}
+.compare b{font-size:1.1em}.recap div{grid-template-columns:4.4em auto}.slip .pair{font-size:.94em}}
+@media print{body{background:white;font-size:11pt}main{padding:0}h2,h3{break-after:avoid}table,.exercise,.slip,.ask,.recap{break-inside:avoid}input{display:none}details>*{display:block}a{color:inherit}}
+
+.bar{height:14px;border-radius:3px;display:flex;margin:.4em 0 1.1em;overflow:hidden;background:var(--teal)}
+.bar > i{display:block;background:#315581}
+.key{display:inline-block;width:.7em;height:.7em;background:#315581;margin-right:5px;border-radius:2px}
+.green{background:var(--teal)}
+.figure{margin:18px 0 6px}
+.figure .pair{font-size:.92em;gap:6px}
+.figure strong{font-size:.95em}
+.result{font-weight:650;margin:10px 0 0}
+button{font:inherit;padding:5px 12px;background:white;border:1px solid #7d97aa;border-radius:7px;color:var(--navy);cursor:pointer}
+section button:hover{background:var(--sea)}
+.exercise fieldset{border:0;padding:0;margin:0;min-width:0}
+input[type=range]{min-height:40px}
+#change[data-sign=negative]{color:#98350e}#change[data-sign=positive]{color:var(--teal)}
+.sidenote{font-size:.92em;color:var(--muted)}
+summary{line-height:1.65;padding:4px 0}
+@media (max-width:420px){.figure .pair{font-size:.86em}.compare{grid-template-columns:1fr}.compare div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 5px}.compare small{width:100%}.exercise .pair{font-size:.95em}h1{font-size:1.8rem}}
+@media print{.bar{print-color-adjust:exact}button{display:none}}
+:root{--navy:var(--ink);--teal:var(--green);--muted:var(--dim)}
+body{background:var(--paper);color:var(--ink)}.top a,.actions a,.trail a,.pager a,.foot a,.jump a{color:var(--ink);text-decoration:none}
+.top a:hover,.foot a:hover,.pager a:hover,.trail a:hover{color:#a73716}
+main{max-width:820px;padding:30px 24px 0}header{border:0;padding:0}
+.trail{display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:14px;color:var(--dim);margin-bottom:20px}
+.banner{background:var(--surface);padding:28px 30px;display:grid;grid-template-columns:1fr 26%;align-items:center;gap:10px;border-radius:16px}
+.banner h1{font-size:clamp(1.6rem,3.4vw,2.32rem);line-height:1.42;margin:12px 0 0;letter-spacing:-.025em;text-wrap:balance}
+.banner svg{width:100%}.banner .kicker{color:var(--tone);letter-spacing:.04em;display:flex;flex-wrap:wrap}
+.intro{margin:22px 0 16px}.actions{gap:12px;flex-wrap:wrap}.actions .pill:not(.quiet){color:white}.actions button{background:transparent}
+.jump{display:flex;flex-wrap:wrap;gap:12px 24px;padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:580}
+.jump a{text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--dim)}
+section{scroll-margin-top:6px;padding:31px 0}section a{text-decoration:underline}
+section button{font-size:15px;padding:8px 14px}.exercise h3:first-child{margin-top:0}
+.compare b{overflow-wrap:anywhere}.pair b{white-space:normal}.compare>div{min-width:0}
+.exercise{background:#e3f0ee}.exercise #point{background:var(--ink);color:white}
+summary{color:var(--green)}.ask,.eq{border-radius:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;padding-top:26px;font-size:15px;flex-wrap:wrap}
+.pager a{font-weight:640}.sharebox{width:100%;font-size:14px;color:var(--dim)}
+#readerProgress{position:fixed;z-index:3;left:0;top:0;height:3px;background:var(--orange);width:0}
+.links .pill{border:1px solid #a8b4ab}.foot{margin-top:38px}
+@media(max-width:580px){main{padding:18px 16px 0}.banner{padding:22px 16px;grid-template-columns:1fr}.banner svg{display:none}.banner h1{font-size:24px;text-wrap:pretty}.actions{gap:8px}.actions .pill{padding:9px 12px}.intro{font-size:17px}.jump{font-size:13px;gap:9px 15px}.trail{font-size:13px;margin-bottom:15px}section{padding:24px 0}section .slip .pair{flex-wrap:wrap}section table{table-layout:auto;font-size:13px}td,th{padding:7px 2px;overflow-wrap:anywhere}td:not(:first-child){white-space:normal}table{font-variant-numeric:tabular-nums}}
+@media print{.top,.pager,.jump,.trail,.actions,#readerProgress,.foot a{display:none}.banner{padding:0}.foot{width:100%;margin:0}}
+
+/* Contribution chart and break-even scale */
+.slip .split{display:flex;height:16px;margin:11px 0 14px;overflow:hidden;border-radius:4px}
+.slip .split i,.slip .legend i{background:#15654e}
+.slip .split i:nth-child(2),.slip .legend:nth-of-type(2) i{background:#365988}
+.slip .split i:nth-child(3),.slip .legend:nth-of-type(3) i{background:#b46a24}
+.slip .legend{font-size:.91em;display:flex;gap:7px;align-items:baseline;margin:8px 0;line-height:1.6}
+.slip .legend i{height:.7em;width:.7em;flex-shrink:0;border-radius:2px}
+.slip .legend b{white-space:nowrap;margin-left:auto}
+.slip .legend span,section caption.caption{text-wrap:balance}
+section details code{font:.9em var(--mono);background:var(--sky);border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}
+#lab .ruler{padding-bottom:4px;margin-top:15px}
+#lab .scale{position:relative;height:8px;border-radius:4px;background:linear-gradient(to right,#c58a61 0 var(--cut),#23775f var(--cut) 100%)}
+#lab .scale i{position:absolute;left:var(--dot);top:50%;transform:translate(-50%,-50%);height:17px;width:17px;background:var(--ink);border:2px solid white;box-shadow:0 0 0 1px var(--ink);border-radius:50%}
+#lab .ruler .pair{font-size:.8rem;font-weight:500;color:var(--dim)}
+#lab .buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#lab .buttons button{min-height:42px;padding:7px 12px}
+@media(max-width:420px){.slip .legend{font-size:.87em}#lab .ruler .pair{font-size:.77rem}#lab .buttons button{flex:1 1 auto}}
+@media print{.slip .split,.slip .legend i{print-color-adjust:exact;-webkit-print-color-adjust:exact}#lab .buttons,#lab .ruler{display:none}}
+</style>
+</head>
+<body id="top">
+<div class="top"><div class="wrap barrow">
+<a class="brand" href="index.html" aria-label="每天一家公司首页"><svg viewBox="0 0 44 44" width="44" height="44" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true">
+  <rect width="44" height="44" rx="11" fill="#192e32"/>
+  <path fill="#f5f1dd" d="M7 13 20.7 17V35L7 30.8zM37 13 23.3 17V35L37 30.8z"/>
+  <path d="M22 14 11 10.7 22 7l11 3.7z" fill="#ff7b46"/>
+  <path d="M11 26v-6m3 7V19m3 9v-5" stroke="#192e32" stroke-width="1.5"/>
+  <path d="m26.5 22 7-2m-7 6 7-2" stroke="#192e32" stroke-width="1.5"/>
+</svg><span><b>每天一家公司</b><small>ONE COMPANY A DAY</small></span></a>
+<nav class="links" aria-label="主菜单"><a class="wide" href="index.html#library">案例库</a><a href="index.html#guide">阅读指南</a><a class="pill quiet" href="https://github.com/ChengTang1205/one-company-a-day">GitHub <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></nav>
+</div></div>
+<div id="readerProgress" aria-hidden="true"></div>
+<main><div class="trail"><a href="index.html#library">← 返回案例库</a><span>2026.12.17　·　10–15 分钟</span></div>
+<header>
+<div class="banner melon"><div><div class="kicker">DAY 04　/　NVIDIA　·　半导体</div>
+<h1>算力便宜 30%，还用英伟达吗？</h1></div><svg viewBox="0 0 260 186" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none" stroke="#183334" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<ellipse cx="130" cy="165" rx="76" ry="6" fill="#183334" opacity=".14" stroke="none"/>
+<g transform="rotate(-12 130 90)">
+<path d="M67 61H44L30 47H18m49 35H27M67 103H37l-15 15m45 6H53l-13 13m153-76h20l15-15m-35 36h42m-42 21h21l13 13h15m-49 8h9l13 13" stroke-width="2.5"/>
+<g fill="#fff9ec" stroke-width="2.5">
+<circle cx="18" cy="47" r="4"/><circle cx="27" cy="82" r="4"/><circle cx="22" cy="118" r="4"/><circle cx="40" cy="137" r="4"/>
+<circle cx="228" cy="46" r="4"/><circle cx="235" cy="82" r="4"/><circle cx="242" cy="116" r="4"/><circle cx="215" cy="137" r="4"/>
+</g>
+<path d="M92 23v135m19-135v135m19-135v135m19-135v135m19-135v135" stroke-width="10"/>
+<path d="M92 23v135m19-135v135m19-135v135m19-135v135m19-135v135" stroke="#ffc553" stroke-width="4.5"/>
+<rect x="65" y="39" width="128" height="110" rx="12" fill="#183334"/>
+<rect x="66" y="33" width="128" height="110" rx="12" fill="#63bc98"/>
+<path d="M88 61H77m11 18H77m11 18H77m11 18H77m106-54h-11m11 18h-11m11 18h-11m11 18h-11M103 45v12m18-12v12m18-12v12m18-12v12m-54 62v12m18-12v12m18-12v12m18-12v12" stroke-width="2"/>
+<circle cx="78" cy="45" r="3" fill="#183334" stroke="none"/>
+<rect x="88" y="52" width="84" height="74" rx="7" fill="#183334"/>
+<rect x="90" y="49" width="84" height="74" rx="7" fill="#fff9ec"/>
+<path d="m134 59-24 34h18l-6 20 33-36h-20l12-18Z" fill="#ffb538"/>
+</g>
+<path d="M28 43h16m-8-8v16m173 87v19m-9-9h18M57 25l9 10m-17 2 10 4" stroke-width="2.6"/>
+</svg></div>
+<p class="intro">假设你的金融科技公司每年花 100 万美元租用英伟达 GPU。另一家平台给出七折报价，采购经理说每年能省 30 万美元。工程师问，同样一小时，能交付多少份合格的答案？</p>
+<div class="actions"><a class="pill" href="#decision"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4m4 0h10M3 17h10m4 0h4M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0Zm6 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg> 试算算力迁移</a>
+<button type="button" id="share" class="pill quiet"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15l6-6m-4-2 2-2a5 5 0 1 1 7 7l-3 3m-6 2-2 2a5 5 0 1 1-7-7l3-3"/></svg> 复制链接</button>
+<a download="nvidia.html" class="pill quiet" href="nvidia.html"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> 离线保存</a>
+<span class="sharebox" role="status" id="notice" hidden></span></div>
+<nav class="jump" aria-label="快速跳转"><a href="#financials">财报拆解</a><a href="#decision">CEO 决策题</a><a href="#review">复习卡片</a></nav>
+</header>
+<section>
+<h2><span>01</span>搜一笔基金费用，谁赚到了钱？</h2>
+<p>假设你在理财应用里问，“我持有的这个份额，管理费每年收多少？”你希望几秒钟内看到正确的费率、适用的份额类别和原文页码。哪怕数字看起来很合理，引用了另一类份额的费率，这次回答也得作废。</p>
+<p>应用可以把问题和基金文件转成一组组数字，再批量计算哪些段落最相似。图形处理器（GPU）能同时做大量相似的计算。这正是英伟达从图形处理走向 AI 计算的一个切入口。</p>
+<p><strong>英伟达（NASDAQ · NVDA）</strong>设计芯片，也提供把多台机器连起来的网络设备、整套计算系统和配套软件。2006 年推出的 CUDA 开发平台，让程序员能用 GPU 做更多通用计算。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">英伟达 2026 财年年报，第 1 项</a></p>
+</section>
+<section>
+<h2><span>02</span>从一笔订阅费，追到一张设备订单</h2>
+<p>以一家租用云端算力的金融应用为例，沿着它的成本往上找，就能看懂客户各自愿意为什么付钱。</p>
+<div class="slip">
+<div class="cap">一种常见的采购路径　·　情境示意</div>
+<p><strong>用户 → 金融应用</strong><br>付订阅费，换取省下的查找时间与可核对的答案。</p>
+<p><strong>金融应用 → 云服务商</strong><br>按使用时间租算力，需求高峰时可以增加机器，低谷时可以少租。</p>
+<p><strong>云服务商 → 设备厂商或英伟达</strong><br>采购计算与网络系统。设备能多快上线、每小时能接多少合格任务，都会影响投资回报。</p>
+</div>
+<p>在这条路径里，用户多问一次，英伟达当下能多收多少钱？<strong>可能是零。</strong>云服务商手里若还有空余算力，可以先用现有机器消化需求。利用率持续上升、扩容后的预期收入又足够高，才更有理由下新订单。</p>
+<p class="sidenote">英伟达把直接采购的设备厂商、云服务商等列为直接客户。最终使用算力的企业可能是间接客户。不同层级的收入不能混在一起计算。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q，第 25 页及管理层讨论</a></p>
+</section>
+<section id="financials">
+<h2><span>03</span>投资者读表，先算增长，再看回款</h2>
+<p>英伟达 2027 财年第三季度落在 2026 年。这里比较的是<strong>截至 2026 年 10 月 25 日的单季</strong>和截至 2025 年 10 月 26 日的上年同期。公司于 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm">2026 年 12 月 9 日提交季报</a>。</p>
+<table>
+<caption class="caption">金额为亿美元，财务指标按美国 GAAP，未经审计</caption>
+<thead><tr><th scope="col">指标</th><th scope="col">FY26 Q3</th><th scope="col">FY27 Q3</th><th scope="col">同比</th></tr></thead>
+<tbody>
+<tr><td>营收</td><td>570.06</td><td>1,158.44</td><td>+103.2%</td></tr>
+<tr class="em"><td>其中，数据中心</td><td>512.15</td><td>1,076.10</td><td>+110.1%</td></tr>
+<tr><td>毛利率</td><td>73.41%</td><td>74.82%</td><td>+1.41 *</td></tr>
+<tr><td>营业利润</td><td>360.10</td><td>775.20</td><td>+115.3%</td></tr>
+<tr><td>净利润</td><td>319.10</td><td>652.87</td><td>+104.6%</td></tr>
+<tr><td>经营现金净流入</td><td>237.50</td><td>482.53</td><td>+103.2%</td></tr>
+</tbody></table>
+<p class="caption">* 毛利率变化单位为百分点。比率按原始金额计算。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 第 3、26、32 页</a>按本期市场平台分类重列比较期。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">单季补充财务表第 1、3 页</a>单列了季度现金流，10-Q 的现金流量表列的是九个月累计数。</p>
+<h3>每卖 100 美元，营业利润多了多少？</h3>
+<p>把营业利润除以营收，答案从 63.17 美元升到 66.92 美元，多了 3.75 美元。拆成两部分就清楚了。</p>
+<div class="eq">毛利多了 <strong>1.41</strong> 美元<br>每 100 美元收入分摊的营业费用少了 <strong>2.34</strong> 美元<br>两项合计，营业利润多了 <strong>3.75</strong> 美元</div>
+<p>营业费用总额其实从 58.39 亿升至 91.56 亿美元。收入翻倍，费用涨得慢一些，费用率就从 10.24% 降到 7.90%。这就是<strong>经营杠杆</strong>的一种表现。若扩张放缓，研发团队的成本未必能同步降下来。</p>
+<h3>赚到的利润，有多少变成了现金？</h3>
+<p>本季经营现金净流入相当于净利润的 <strong>73.9%</strong>，上年同期为 74.4%。现金流量表显示，本季应收账款和存货变动分别占用 180.52 亿和 81.48 亿美元，其他调整抵消了部分影响。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">核对经营活动现金流</a></p>
+<p>管理层披露，应收账款周转天数从<strong>上季的 60 天升至 64 天</strong>，解释包括新品发货时点和部分大客户的账期延长。我的下一步是看回款天数能否回落。仅凭单季变化，还不能认定客户出现支付困难。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">财务负责人说明</a></p>
+</section>
+<section>
+<h2><span>04</span>CUDA 的优势，藏在哪几行代码里？</h2>
+<p>回到基金文件搜索。团队要把成千上万个问题和文件片段配对打分。这类工作可以用矩阵乘法批量完成。英伟达提供了现成的 <a href="https://developer.nvidia.com/cublas">cuBLAS 数学库</a>，团队能直接调用已优化的计算程序，还能用 <a href="https://developer.nvidia.com/cuda/toolkit">CUDA 工具包</a>查出程序慢在哪里。</p>
+<p><strong>今天省下的时间，会改变明天的选择。</strong>第一支团队把功能做出来，第二支团队复用它的代码和排错经验。时间久了，公司积累了内部工具、性能基准和熟练的工程师。换平台时，采购团队得给重新验证这些成果留出预算。</p>
+<details><summary>反过来想，代码中写着 cuda，就一定得买英伟达吗？</summary>
+<p>在受支持的 AMD 硬件上，装好对应的 PyTorch ROCm 版本，<code>torch.device('cuda')</code> 这行代码也可以保留。<a href="https://docs.pytorch.org/docs/2.15/notes/hip.html">PyTorch 刻意复用了相同接口</a>，降低了通用程序的迁移门槛。</p>
+<p>如果团队为英伟达芯片写过专门的加速代码，情况就不同了。<a href="https://rocm.docs.amd.com/projects/HIPIFY/en/latest/index.html">AMD 的 HIPIFY 工具</a>能转换部分程序。某个依赖库没有对应实现时，还需人工替换，性能也得重新调试。能顺利启动，只是验收的第一步。</p>
+</details>
+<p><strong>我的判断</strong>　衡量这道护城河，可以问客户两个问题。换平台要花多少工程师工时？换完后高峰时段每小时能交付多少合格答案？前者影响一次性开支，后者会年年影响账单。英伟达披露的 74.82% 是全公司的毛利率，无法从中单独算出 CUDA 的溢价。</p>
+</section>
+<section>
+<h2><span>05</span>未来增长，先看谁贡献了新增收入</h2>
+<p>本季数据中心占总收入的 92.89%。再换个问题，如果把同比新增的 588.38 亿美元摊开，最大的增量来自哪一组客户？</p>
+<div class="slip">
+<div class="cap">每新增 100 美元收入，来源如下</div>
+<div class="split" aria-hidden="true"><i style="width:53.37%"></i><i style="width:42.48%"></i><i style="width:4.15%"></i></div>
+<p class="legend"><i></i><span>AI 云、工业和企业客户合计</span><b>53.37 美元</b></p>
+<p class="legend"><i></i><span>超大规模客户</span><b>42.48 美元</b></p>
+<p class="legend"><i></i><span>边缘计算</span><b>4.15 美元</b></p>
+<p class="caption">前两项同属数据中心，合计 95.85 美元。计算用各类收入同比增量 313.99 亿、249.96 亿、24.43 亿美元分别除以 588.38 亿美元。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 第 32 页，按本期重列数据计算</a></p>
+</div>
+<p>超大规模客户的当季收入仍然最大，达到 601.36 亿美元。但 AI 云、工业和企业这一组合从 160.75 亿升到 474.74 亿美元，贡献了过半增量。这一组也包含算力出租商，仅凭这个数字，无法知道其中有多少增长来自普通企业自建机房。</p>
+<p>管理层在<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">本季业务说明</a>中把增长归因于 Rubin 系统、单独销售的 Vera CPU 和 Blackwell Ultra 的持续增长。我会继续追问，新机器投入使用后，付费任务能否填满它们？如果长期空置，即使 AI 使用量继续增长，云服务商也可能推迟下一轮采购。</p>
+</section>
+<section>
+<h2><span>06</span>三件可能让判断改变的事</h2>
+<ol>
+<li><strong>大客户找到更经济的替代方案。</strong>本季三家直接客户分别占营收的 14%、11%、11%。若一类任务足够稳定，客户更容易在大量重复调用中摊薄迁移成本。三家直接客户背后还可能有共同的最终用户。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q，第 25、34 页</a></li>
+<li><strong>先锁定的产能，后来用不完。</strong>截至季末，供应与产能承诺约 3,900 亿美元，上季为 2,790 亿美元，增加主要来自多年期存储器采购。这些承诺分多年履行，不能当成单季费用。需求转弱时，我会跟踪存货、采购义务拨备与毛利率。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 附注 10</a>、<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">财务负责人说明</a></li>
+<li><strong>财务信息能否及时、完整地传递。</strong>管理层披露财务报告内控存在重大缺陷，涉及潜在利益冲突关系的报告和内部举报的上报流程。公司表示，这些缺陷未导致历史报表或本季报表错报。读者仍需追踪独立调查和整改测试的结果。<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q 第 38–39 页，Controls and Procedures</a></li>
+</ol>
+</section>
+<section id="decision">
+<h2><span>07</span>CEO 决策题 · 七折算力，要签三年吗？</h2>
+<div class="ask">
+<strong>你是开场那家金融科技公司的 CEO。</strong>
+<p>现平台每年租金 100 万美元。新平台每小时便宜 30%，同一批问题、同等质量和时限下，每个计费小时能交付的合格答案只有原来的 75%。改代码、并行测试和切换要在今天一次性花掉 30 万美元。</p>
+<p>假设工作量三年不变，所需机时可按比例增减，两边都有足够容量。租金在每年末付，年折现率 10%，其他成本相同，忽略税费与残值。</p>
+<strong>先想 30 秒。你会签吗？如果不签，你最想让供应商改善哪个条件？</strong>
+</div>
+<h3>CFA 练习 · 先统一工作量，再比较净现值</h3>
+<p>假设原来 1 小时能做完 100 份合格答案，现在 1 小时只能做 75 份。要交付同样的 100 份，得租 100 ÷ 75 ≈ 1.33 小时。于是，价格打七折后，账单仍有原来的 93.33%。</p>
+<div class="eq">新平台年租金 = 100 × 70% ÷ 75% ≈ <strong>93.33 万美元</strong><br>年节省额 ≈ <strong>6.67 万美元</strong><br>三年节省额现值 ≈ 6.6667 × 2.48685 = <strong>16.58 万美元</strong><br>迁移净现值（NPV）≈ 16.58 − 30 = <strong>−13.42 万美元</strong></div>
+<p>折现系数 2.48685 来自 1/1.1 + 1/1.1² + 1/1.1³。今天付出的 30 万美元要与未来三年节省额的<strong>今天价值</strong>比较。这里的负数表示，按 10% 的回报要求，换平台比继续用原平台少创造了 13.42 万美元的价值。</p>
+<div class="exercise" id="lab">
+<div class="cap">动手算一遍　·　替代平台报价单</div>
+<p class="caption">金额单位为万美元。先把合格吞吐量从 75% 调至 80%，再试试让迁移费多出 2 万美元。</p>
+<fieldset>
+<div class="pair"><label for="discount">每小时租金折扣</label><output id="discountOut" for="discount">便宜 30%</output></div>
+<input type="range" id="discount" min="0" max="50" step="1" value="30">
+<div class="pair"><label for="speed">合格吞吐量相对原平台</label><output id="speedOut" for="speed">75%</output></div>
+<input type="range" id="speed" min="50" max="150" step="1" value="75">
+<div class="pair"><label for="move">一次性迁移费</label><output id="moveOut" for="move">30 万</output></div>
+<input type="range" id="move" min="0" max="60" step="1" value="30">
+</fieldset>
+<div class="compare" aria-live="polite" aria-atomic="true">
+<div><span>新平台年租金</span><b id="rent">93.33 万</b><small id="saving">每年省 6.67 万</small></div>
+<div><span>三年迁移净现值</span><b id="change" data-sign="negative">−13.42 万</b><small id="boundary">持平吞吐量约 79.6%</small></div>
+</div>
+<div class="ruler" aria-hidden="true">
+<div class="scale" id="scale" style="--cut:29.6%;--dot:25%"><i></i></div>
+<div class="pair"><span>50%</span><span>圆点为当前吞吐量</span><span>150%</span></div>
+</div>
+<p class="result" id="explain" aria-live="polite">按当前报价，迁移不划算。三年节省额现值为 16.58 万美元。</p>
+<div class="buttons"><button type="button" id="point">试算最低可行值 80%</button><button type="button" id="reset">恢复原题</button></div>
+<p class="caption">分界线对应净现值为零，右侧更有利于迁移。按钮将吞吐量调至净现值不为负的最小整数百分比。全部按未舍入数据计算。这里的报价与实测表现均为虚构，不能用来比较真实厂商。</p>
+</div>
+<details id="answer"><summary>看我的决定，以及我会向供应商争取什么</summary>
+<p><strong>我会保留现平台，争取一个可随时退出的小规模试点。</strong>先拿没有实时要求的夜间批处理做测试。线上问答和夜间批处理各算一笔账，不能拿夜间成绩替线上签约。</p>
+<p>按原题计算，迁移费最多约能承受 16.58 万美元。若供应商能承担约 13.42 万美元的差额，项目就接近持平。另一条路是提高吞吐量，持平条件为 70% ÷ [1 − 30 ÷ (100 × 2.48685)] ≈ <strong>79.6%</strong>。</p>
+<p>实测到 80% 时，净现值刚到 <strong>+1.09 万美元</strong>，多花 2 万就变为负数。如果覆盖财报发布高峰和长文档的复测能稳定达到 85%，质量达标，且迁移成本封顶 30 万，净现值约 <strong>+13.89 万美元</strong>，我会支持分批迁移。85% 是我为这道题留的余量。</p>
+<p><strong>换到英伟达这一侧</strong>，我会优先研究客户实际流程中哪些步骤让昂贵的机器空等。若通过改进软件就能让同一批机器多交付合格答案，客户也有理由续用。若客户的任务高度标准化，迁移越来越便宜，我会重新评估价格。</p>
+</details>
+</section>
+<section>
+<h2><span>08</span>明天上班，给 AI 金融产品换一个分母</h2>
+<p>下次评估一个更便宜的模型，可以请业务、工程与财务一起定一个指标。</p>
+<div class="eq"><strong>每千份合格答案的成本</strong><br>＝（算力费 + 检索费 + 重试费 + 人工复核费）÷ 合格答案数 × 1,000</div>
+<p class="caption">各项开支采用同一期间，单列的重试费只计尚未包含在算力和检索账单中的增量费用。同一问题成功重试后只计一份交付。</p>
+<p>拿一批已脱敏、已有标准答案的基金费率问题，让两套系统在相同负载下各跑一遍。预先约定份额、费率、原文出处和响应时限。记录首次答对率、最终合格率和人工花费，严重错误应单独检查。即使单份成本更低，也要看能否完成同一批需求。</p>
+<p><strong>带到个人工作里</strong>，下次有人给你演示一款能把写初稿的时间减半的工具，记得多计一次时。从收到材料开始，到核对原文、修正数字、交出可签发的报告为止。这个时间差才是你能拿去做下一件事的时间。</p>
+</section>
+<section id="review">
+<h2>复习卡片 · NVIDIA</h2>
+<div class="recap">
+<div><b>公司与行业</b><span>英伟达（NVDA），半导体与加速计算基础设施。</span></div>
+<div><b>商业模式</b><span>销售芯片、网络和计算系统，配套软件帮助客户把设备投入使用。</span></div>
+<div><b>竞争优势</b><span>优化好的软件库、开发经验和现有工作流程能降低单位交付成本，也会形成转换成本。</span></div>
+<div><b>财务指标</b><span>FY27 Q3 营收 1,158.44 亿美元，毛利率 74.82%，营业利润率 66.92%。</span></div>
+<div><b>经营观察</b><span>数据中心贡献 95.85% 同比新增收入。应收账款周转天数环比从 60 天升到 64 天。</span></div>
+<div><b>主要风险</b><span>大客户替代、长期采购承诺、内控整改与回款。</span></div>
+<div><b>CEO 决策</b><span>原题先试点。按给定租金与迁移费，合格吞吐量约达原平台的 79.6% 时持平。</span></div>
+<div><b>个人启发</b><span>用每份验收合格的交付成本，评估 AI 工具带来的实际节省。</span></div>
+<div><b>记住概念</b><span>转换成本、经营杠杆、增长贡献、净现值和盈亏平衡点。</span></div>
+</div>
+<details><summary>一分钟自测 · 如果两边每小时能交付同样多的合格答案，原题结论会变吗？</summary>
+<p>会。合格吞吐量为 100% 时，租金每年实省 30 万美元。三年迁移净现值约为 30 × 2.48685 − 30 = <strong>+44.61 万美元</strong>。区别在于七折报价能否完整地转化为七折账单。</p></details>
+</section>
+<script>
+(() => {
+ const byId = id => document.getElementById(id);
+ const inputs = ['discount','speed','move'];
+ const factor = [1,2,3].reduce((s,t) => s+1/Math.pow(1.1,t),0);
+ const threshold = () => (100-Number(byId('discount').value))/(1-Number(byId('move').value)/(100*factor));
+ const fixed = v => Math.abs(v).toFixed(2);
+ const signed = v => Math.abs(v)<1e-8 ? '0.00' : (v<0?'−':'+')+(Math.abs(v)<0.005?Math.abs(v).toFixed(5):fixed(v));
+ function update(){
+  const [discount,speed,move] = inputs.map(key=>Number(byId(key).value));
+  const rent=100*(100-discount)/speed;
+  const saved=100-rent, present=saved*factor, net=present-move;
+  const limit=threshold();
+  const same = Math.abs(net)<1e-8, positive = net>0 && !same;
+  for(const [id,display] of [['discount',discount?'便宜 '+discount+'%':'同价'],['speed',speed+'%'],['move',move+' 万']]){
+    byId(id+'Out').textContent=display;
+    byId(id).setAttribute('aria-valuetext',display);
+  }
+  byId('rent').textContent=fixed(rent)+' 万';
+  byId('saving').textContent=Math.abs(saved)<1e-8?'两边租金相同':(saved>0?'每年省 ':'每年多付 ')+fixed(saved)+' 万';
+  byId('change').textContent=signed(net)+' 万';
+  byId('change').dataset.sign=same?'zero':positive?'positive':'negative';
+  byId('boundary').textContent='持平吞吐量约 '+limit.toFixed(1)+'%';
+  byId('scale').style.setProperty('--cut',(limit-50)+'%');
+  byId('scale').style.setProperty('--dot',(speed-50)+'%');
+  const verdict=same?'迁移恰好持平。':positive?'迁移有正收益。':'迁移不划算。';
+  const basis=Math.abs(present)<1e-8?'两边三年租金相同。':'三年'+(present>0?'节省额':'额外租金')+'现值为 '+fixed(present)+' 万美元。';
+  byId('explain').textContent='按当前报价，'+verdict+basis;
+  byId('point').textContent='试算最低可行值 '+Math.ceil(limit-1e-8)+'%';
+ }
+ for (const key of inputs) byId(key).addEventListener('input',update);
+ byId('point').addEventListener('click',()=>{byId('speed').value=Math.ceil(threshold()-1e-8);update()});
+ byId('reset').addEventListener('click',()=>{for(const key of inputs) byId(key).value=byId(key).defaultValue;update()});
+ window.addEventListener('pageshow',update);
+ let opened=[];
+ window.addEventListener('beforeprint',()=>{opened=Array.from(document.querySelectorAll('details:not([open])'));opened.forEach(d=>d.open=true)});
+ window.addEventListener('afterprint',()=>{opened.forEach(d=>d.open=false);opened=[]});
+ update();
+})();
+</script>
+<nav class="pager" aria-label="更多案例">
+<a href="apple.html">← 上一期 · Apple</a>
+<a href="index.html#library">浏览全部案例 →</a>
+</nav></main>
+<footer class="foot wrap"><div><strong>每天一家公司</strong>　独立学习项目，含 AI 辅助整理。<br>资料以原始披露为准。练习参数为教学假设，不构成投资建议。</div>
+<a class="mini" href="https://github.com/ChengTang1205/one-company-a-day/issues">建议选题或纠错 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
+<script>
+(() => {
+  const meter = document.getElementById('readerProgress');
+  function updateProgress() {
+    const height = document.documentElement.scrollHeight - innerHeight;
+    meter.style.width = Math.min(100, Math.max(0, height ? 100 * scrollY / height : 0)) + '%';
+  }
+  window.addEventListener('scroll', updateProgress, {passive: true});
+  window.addEventListener('resize', updateProgress);
+  document.addEventListener('toggle', updateProgress, true);
+  updateProgress();
+  const share = document.getElementById('share');
+  share.hidden = location.protocol === 'file:';
+  share.addEventListener('click', async () => {
+    const url = new URL(location.pathname, location.origin).href;
+    const notice = document.getElementById('notice');
+    try {
+      await navigator.clipboard.writeText(url);
+      notice.textContent = '已复制本篇链接';
+    } catch {
+      notice.textContent = '本篇链接  ' + url;
+    }
+    notice.hidden = false;
+  });
+})();
+</script>
+</body>
+</html>

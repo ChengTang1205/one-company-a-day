@@ -112,6 +112,25 @@ summary{color:var(--green)}.ask,.eq{border-radius:8px}
 .links .pill{border:1px solid #a8b4ab}.foot{margin-top:38px}
 @media(max-width:580px){main{padding:18px 16px 0}.banner{padding:22px 16px;grid-template-columns:1fr}.banner svg{display:none}.banner h1{font-size:24px;text-wrap:pretty}.actions{gap:8px}.actions .pill{padding:9px 12px}.intro{font-size:17px}.jump{font-size:13px;gap:9px 15px}.trail{font-size:13px;margin-bottom:15px}section{padding:24px 0}section .slip .pair{flex-wrap:wrap}section table{table-layout:auto;font-size:13px}td,th{padding:7px 2px;overflow-wrap:anywhere}td:not(:first-child){white-space:normal}table{font-variant-numeric:tabular-nums}}
 @media print{.top,.pager,.jump,.trail,.actions,#readerProgress,.foot a{display:none}.banner{padding:0}.foot{width:100%;margin:0}}
+
+/* Contribution chart and break-even scale */
+.slip .split{display:flex;height:16px;margin:11px 0 14px;overflow:hidden;border-radius:4px}
+.slip .split i,.slip .legend i{background:#15654e}
+.slip .split i:nth-child(2),.slip .legend:nth-of-type(2) i{background:#365988}
+.slip .split i:nth-child(3),.slip .legend:nth-of-type(3) i{background:#b46a24}
+.slip .legend{font-size:.91em;display:flex;gap:7px;align-items:baseline;margin:8px 0;line-height:1.6}
+.slip .legend i{height:.7em;width:.7em;flex-shrink:0;border-radius:2px}
+.slip .legend b{white-space:nowrap;margin-left:auto}
+.slip .legend span,section caption.caption{text-wrap:balance}
+section details code{font:.9em var(--mono);background:var(--sky);border-radius:3px;padding:1px 4px;overflow-wrap:anywhere}
+#lab .ruler{padding-bottom:4px;margin-top:15px}
+#lab .scale{position:relative;height:8px;border-radius:4px;background:linear-gradient(to right,#c58a61 0 var(--cut),#23775f var(--cut) 100%)}
+#lab .scale i{position:absolute;left:var(--dot);top:50%;transform:translate(-50%,-50%);height:17px;width:17px;background:var(--ink);border:2px solid white;box-shadow:0 0 0 1px var(--ink);border-radius:50%}
+#lab .ruler .pair{font-size:.8rem;font-weight:500;color:var(--dim)}
+#lab .buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+#lab .buttons button{min-height:42px;padding:7px 12px}
+@media(max-width:420px){.slip .legend{font-size:.87em}#lab .ruler .pair{font-size:.77rem}#lab .buttons button{flex:1 1 auto}}
+@media print{.slip .split,.slip .legend i{print-color-adjust:exact;-webkit-print-color-adjust:exact}#lab .buttons,#lab .ruler{display:none}}
 </style>
 </head>
 <body id="top">
@@ -361,7 +380,7 @@ summary{color:var(--green)}.ask,.eq{border-radius:8px}
 </script>
 <nav class="pager" aria-label="更多案例">
 <a href="visa.html">← 上一期 · Visa</a>
-<a href="index.html#library">浏览全部案例 →</a>
+<a href="nvidia.html">下一期 · NVIDIA →</a>
 </nav></main>
 <footer class="foot wrap"><div><strong>每天一家公司</strong>　独立学习项目，含 AI 辅助整理。<br>资料以原始披露为准。练习参数为教学假设，不构成投资建议。</div>
 <a class="mini" href="https://github.com/ChengTang1205/one-company-a-day/issues">建议选题或纠错 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></footer>
