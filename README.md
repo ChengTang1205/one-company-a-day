@@ -18,6 +18,7 @@
 | [02 · Visa](https://chengtang1205.github.io/one-company-a-day/visa.html) | 银行承诺多给两成交易，应该给哪些订单返还费用？ | 双边市场、网络效应、边际贡献 | [改合同](https://chengtang1205.github.io/one-company-a-day/visa.html#decision) |
 | [03 · Apple](https://chengtang1205.github.io/one-company-a-day/apple.html) | 每人补贴 500 港元，成交率从 10% 升到 12.5%，还要扩大推广吗？ | 转换成本、卡方检验、增量获客成本 | [算补贴](https://chengtang1205.github.io/one-company-a-day/apple.html#decision) |
 | [04 · NVIDIA](https://chengtang1205.github.io/one-company-a-day/nvidia.html) | 算力租金便宜 30%，值得花 30 万美元换平台吗？ | CUDA、经营杠杆、净现值 | [算迁移成本](https://chengtang1205.github.io/one-company-a-day/nvidia.html#decision) |
+| [05 · BlackRock](https://chengtang1205.github.io/one-company-a-day/blackrock.html) | ETF 年费率降 1 个基点，新增 60 亿美元何时到账才够？ | 平均管理规模、净流入、基点 | [算降费门槛](https://chengtang1205.github.io/one-company-a-day/blackrock.html#decision) |
 
 ## 先用一分钟试试
 

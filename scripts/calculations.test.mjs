@@ -7,6 +7,7 @@ import { runInNewContext } from 'node:vm';
 // 只运行人工审阅过的脚本。修改脚本时先复核差异，再更新对应的摘要。
 // node:vm 只隔离运行状态，CI 仍须使用只读权限且不注入密钥。
 const reviewed = {
+  blackrock: '6831fc42445b40a33ffccdfd47ddbe8c59bfb804110ca77bdae8896aaab764c4',
   costco: '65bda0d7a249553154053431c9e617ced7ef8d93177eec0ed4d18be366810540',
   visa: '7505e8d6c0f1580305b4cdbe779b2a558f3ac197185d9db924df6aefa88e2b5f',
   apple: '9ffb851937ec22eaa660a588fb5e5664401cb928177eb4a6abe016295c56c8d1',
@@ -152,6 +153,56 @@ test('NVIDIA · 每种折扣和迁移费下，最低可行吞吐量对应非负�
       assert.ok(numerator(speed) >= 0 && numerator(speed - 1) < 0,
         `折扣 ${discount}%，迁移费 ${move} 万，吞吐量 ${speed}%`);
       assert.equal(n.change.dataset.sign, numerator(speed) === 0 ? 'zero' : 'positive');
+    }
+  }
+});
+
+test('BlackRock · 到账时点影响首年管理费，年末年化收入只看期末规模和费率', () => {
+  const b = calculator('blackrock');
+  const check = (first, runRate, change, sign) => {
+    assert.equal(b.first.textContent, first + ' 万');
+    assert.equal(b.runRate.textContent, runRate + ' 万');
+    assert.equal(b.change.textContent, change + ' 万');
+    assert.equal(b.change.dataset.sign, sign);
+  };
+  check('260.00', '320.00', '−40.00', 'negative');
+  b.months.set(11);
+  check('310.00', '320.00', '+10.00', 'positive');
+  b.months.set(6);
+  b.point.click();
+  assert.equal(Number(b.flow.value), 100);
+  check('300.00', '400.00', '0.00', 'zero');
+  b.flow.set(99);
+  check('299.00', '398.00', '−1.00', 'negative');
+  b.fee.set(1.5);
+  b.months.set(3);
+  b.flow.set(0);
+  check('150.00', '150.00', '−150.00', 'negative');
+  b.point.click();
+  assert.equal(Number(b.flow.value), 400);
+  check('300.00', '750.00', '0.00', 'zero');
+  b.months.set(12);
+  b.fee.set(3);
+  check('1500.00', '1500.00', '+1200.00', 'positive');
+  b.reset.click();
+  assert.deepEqual([b.fee, b.flow, b.months].map(el => Number(el.value)), [2, 60, 6]);
+  check('260.00', '320.00', '−40.00', 'negative');
+});
+
+test('BlackRock · 各费率与持有月数组合下，首年管理费持平所需的最低整亿美元流入', () => {
+  const b = calculator('blackrock');
+  for (let ticks = 15; ticks <= 30; ticks++) {
+    b.fee.set(ticks / 10);
+    for (let months = 3; months <= 12; months++) {
+      b.months.set(months);
+      b.point.click();
+      const flow = Number(b.flow.value);
+      // 费率以 0.1 个基点计，首年收入差额乘 120，避免舍入干扰临界判断。
+      const delta = n => ticks * (100 * 12 + n * months) - 300 * 120;
+      assert.ok(Number.isInteger(flow) && flow >= 0 && flow <= 400);
+      assert.ok(delta(flow) >= 0 && (flow === 0 || delta(flow - 1) < 0),
+        `费率 ${ticks / 10} 个基点，持有 ${months} 个月，新增 ${flow} 亿美元`);
+      assert.equal(b.change.dataset.sign, delta(flow) === 0 ? 'zero' : 'positive');
     }
   }
 });

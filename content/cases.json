@@ -50,5 +50,18 @@
     "exercise": "试算算力迁移",
     "art": "chip",
     "color": "melon"
+  },
+  {
+    "id": "blackrock",
+    "company": "BlackRock",
+    "localName": "贝莱德",
+    "industry": "资产管理",
+    "date": "2026-12-18",
+    "title": "管理费降 1 个基点，多来 60 亿美元够吗？",
+    "intro": "一只管理着 100 亿美元的 ETF，打算把年费率从 0.03% 降到 0.02%。销售团队说能多吸引 60 亿美元。财务主管只问了一句，这笔钱几月到账？",
+    "concepts": ["ETF", "管理规模", "基点"],
+    "exercise": "试算基金降费",
+    "art": "fund",
+    "color": "blue"
   }
 ]
